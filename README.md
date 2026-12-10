@@ -1,6 +1,6 @@
 # Awesome Open-Source Rust Apps for Windows
 
-A curated list of **280 open-source Rust apps that run on Windows**, filtered from [awesome-rust-apps](https://github.com/jaywcjlove/awesome-rust-apps) (snapshot: December 2026).
+Looking for Rust apps you can actually install on Windows? Here are <!--count-->280<!--/count--> of them: terminals, editors, media tools, system utilities, AI apps and more. Each one is open source and has a real Windows installer, package or release. Built on a Windows filter of [awesome-rust-apps](https://github.com/jaywcjlove/awesome-rust-apps), plus many popular apps that list was missing.
 
 [![Screenshot of the searchable site](docs/screenshot.png)](https://shrink-glitch.github.io/Awesome-Rust-Apps-for-Windows/)
 
@@ -8,7 +8,13 @@ A curated list of **280 open-source Rust apps that run on Windows**, filtered fr
 
 ## How apps were selected
 
-Filtered from [awesome-rust-apps](https://github.com/jaywcjlove/awesome-rust-apps). Each app's README was checked for real Windows support: a Windows installer (`.exe`/`.msi`), winget/Scoop/Chocolatey packages, Windows release builds, or a stated Windows platform. Apps that are macOS-only, only *planned* for Windows, or that mention Windows only in passing were left out. Apps marked *beta*/*preview* have early-stage Windows builds.
+1. **Starting point.** Every app from [awesome-rust-apps](https://github.com/jaywcjlove/awesome-rust-apps) (CC0 1.0) was checked, and only those with real Windows support were kept.
+2. **Extended.** Many well-known apps that list does not cover were added, found through GitHub search, winget/Scoop/Chocolatey, other curated lists and community posts.
+3. **Verified.** Each app is written in Rust, has an open-source licence, is not archived, and has real Windows support: a Windows installer (`.exe`/`.msi`), a winget/Scoop/Chocolatey package, a Windows release build, or a stated Windows platform.
+
+Left out: macOS-only apps, apps that only *plan* Windows support or run only through WSL, source-available or non-open-source licences, and libraries or frameworks. Apps marked *beta*/*preview* have early-stage Windows builds.
+
+Star counts are refreshed weekly by a GitHub Action, which also flags archived or missing repositories.
 
 ## Contents
 
