@@ -3465,5 +3465,799 @@
   "note": "",
   "stars": 33164,
   "img": "https://user-images.githubusercontent.com/52205/147996902-9829bd3f-cd33-466e-833e-49a6f3ebd623.png"
+ },
+ {
+  "name": "difftastic",
+  "url": "https://github.com/Wilfred/difftastic",
+  "repo": "Wilfred/difftastic",
+  "desc": "A structural diff tool that understands syntax and compares files by their parse trees.",
+  "cat": "Tools & Utilities",
+  "sub": "Git, DevOps & Code Search",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 26423,
+  "img": "https://raw.githubusercontent.com/Wilfred/difftastic/master/img/wrap_expr.png"
+ },
+ {
+  "name": "Vibe",
+  "url": "https://github.com/thewh1teagle/vibe",
+  "repo": "thewh1teagle/vibe",
+  "desc": "Offline desktop app that transcribes audio and video to text using Whisper.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 8383,
+  "img": "https://raw.githubusercontent.com/thewh1teagle/vibe/main/design/app-preview-light.png"
+ },
+ {
+  "name": "EasyTier",
+  "url": "https://github.com/EasyTier/EasyTier",
+  "repo": "EasyTier/EasyTier",
+  "desc": "Decentralized mesh VPN with WireGuard support, with CLI and GUI clients.",
+  "cat": "Tools & Utilities",
+  "sub": "Network & Proxy",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 15433,
+  "img": "https://raw.githubusercontent.com/EasyTier/EasyTier/main/assets/config-page.png"
+ },
+ {
+  "name": "Wealthfolio",
+  "url": "https://github.com/wealthfolio/wealthfolio",
+  "repo": "wealthfolio/wealthfolio",
+  "desc": "Local-first personal finance app for tracking investments, net worth and spending.",
+  "cat": "Finance",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 9948,
+  "img": "https://raw.githubusercontent.com/wealthfolio/wealthfolio/main/apps/frontend/public/screenshot.webp"
+ },
+ {
+  "name": "Ferrite",
+  "url": "https://github.com/OlaProeis/Ferrite",
+  "repo": "OlaProeis/Ferrite",
+  "desc": "Lightweight native text editor for Markdown, JSON, YAML and TOML files, built with egui.",
+  "cat": "Notes & Writing",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1944,
+  "img": "https://raw.githubusercontent.com/OlaProeis/Ferrite/master/assets/screenshots/demo.gif"
+ },
+ {
+  "name": "Gyroflow",
+  "url": "https://github.com/gyroflow/gyroflow",
+  "repo": "gyroflow/gyroflow",
+  "desc": "Video stabilization application that uses gyroscope and accelerometer data from the camera.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 9831,
+  "img": "https://raw.githubusercontent.com/gyroflow/gyroflow/master/resources/screenshot.jpg"
+ },
+ {
+  "name": "kftray",
+  "url": "https://github.com/hcavarsan/kftray",
+  "repo": "hcavarsan/kftray",
+  "desc": "Manager for kubectl port-forwards and reverse tunnels to expose local services, with GUI and TUI.",
+  "cat": "Tools & Utilities",
+  "sub": "Network & Proxy",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1581,
+  "img": "https://raw.githubusercontent.com/hcavarsan/kftray-blog/main/public/video/kftray-intro-v1-readme.webp"
+ },
+ {
+  "name": "Koharu",
+  "url": "https://github.com/koharu-rs/koharu",
+  "repo": "koharu-rs/koharu",
+  "desc": "Manga translator that uses local machine-learning models for text detection, OCR, inpainting and translation.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 6970,
+  "img": "https://raw.githubusercontent.com/koharu-rs/koharu/main/packages/docs/screenshot.png"
+ },
+ {
+  "name": "Asyar",
+  "url": "https://github.com/Xoshbin/asyar",
+  "repo": "Xoshbin/asyar",
+  "desc": "Extensible keyboard-driven application launcher with a plugin system, similar to Raycast and Alfred.",
+  "cat": "Tools & Utilities",
+  "sub": "Launchers, Docks & Clipboard",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1120,
+  "img": "https://raw.githubusercontent.com/Xoshbin/asyar/main/docs/images/app-icon.png"
+ },
+ {
+  "name": "Thoth",
+  "url": "https://github.com/anitnilay20/thoth",
+  "repo": "anitnilay20/thoth",
+  "desc": "Desktop workspace for exploring large JSON/NDJSON files with lazy loading and JSONPath search, loading CSVs, calling REST APIs and querying PostgreSQL and MySQL, extensible with WASM plugins.",
+  "cat": "Database",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 76,
+  "img": "https://raw.githubusercontent.com/anitnilay20/thoth/main/assets/thoth_icon_256.png"
+ },
+ {
+  "name": "openDJ",
+  "url": "https://github.com/openwave-studio/opendj",
+  "repo": "openwave-studio/opendj",
+  "desc": "Open-source DJ and mixing software built with Rust.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 307,
+  "img": "https://raw.githubusercontent.com/openwave-studio/opendj/main/docs/screenshot.jpg"
+ },
+ {
+  "name": "OxideTerm",
+  "url": "https://github.com/AnalyseDeCircuit/oxideterm",
+  "repo": "AnalyseDeCircuit/oxideterm",
+  "desc": "Native terminal and remote-access client supporting SSH, Mosh, SFTP, Docker, Serial, Telnet, RDP/VNC/SPICE and tunnels, with a built-in IDE and AI/MCP integration.",
+  "cat": "Tools & Utilities",
+  "sub": "Terminals & SSH",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 2185,
+  "img": "https://raw.githubusercontent.com/AnalyseDeCircuit/oxideterm/main/docs/screenshots/welcome.png"
+ },
+ {
+  "name": "cleaner",
+  "url": "https://github.com/vyrti/cleaner",
+  "repo": "vyrti/cleaner",
+  "desc": "Disk space usage analyzer and cleaner in the style of ncdu.",
+  "cat": "Tools & Utilities",
+  "sub": "System Monitors & Disk Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 61,
+  "img": "https://raw.githubusercontent.com/vyrti/cleaner/main/pic.png"
+ },
+ {
+  "name": "SoloMD",
+  "url": "https://github.com/zhitongblog/solomd",
+  "repo": "zhitongblog/solomd",
+  "desc": "Local-first Markdown editor with a bundled MCP server and bring-your-own-key support for multiple AI providers.",
+  "cat": "Notes & Writing",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1889,
+  "img": "https://raw.githubusercontent.com/zhitongblog/solomd/main/web/public/contact/telegram.jpg"
+ },
+ {
+  "name": "Risuko",
+  "url": "https://github.com/YueMiyuki/Risuko",
+  "repo": "YueMiyuki/Risuko",
+  "desc": "Full-featured download manager with a desktop app and CLI.",
+  "cat": "Tools & Utilities",
+  "sub": "Download Managers",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 131,
+  "img": "https://raw.githubusercontent.com/YueMiyuki/Risuko/main/static/readme/UI.png"
+ },
+ {
+  "name": "watchexec",
+  "url": "https://github.com/watchexec/watchexec",
+  "repo": "watchexec/watchexec",
+  "desc": "Runs commands in response to file system modifications.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 7469
+ },
+ {
+  "name": "BongoCat",
+  "url": "https://github.com/ayangweb/BongoCat",
+  "repo": "ayangweb/BongoCat",
+  "desc": "Cross-platform interactive desktop pet that reacts to keyboard and mouse input.",
+  "cat": "Tools & Utilities",
+  "sub": "Privacy & Misc",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 25148,
+  "img": "https://i0.hdslb.com/bfs/openplatform/65129576aa3062f840d0640c060298c1d52b9be2.png"
+ },
+ {
+  "name": "Seelen UI",
+  "url": "https://github.com/eythaann/Seelen-UI",
+  "repo": "eythaann/Seelen-UI",
+  "desc": "Customizable desktop environment for Windows 10/11 with a tiling window manager, dock, toolbar and launcher.",
+  "cat": "Tools & Utilities",
+  "sub": "Launchers, Docks & Clipboard",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "stars": 18891,
+  "img": "https://raw.githubusercontent.com/eythaann/Seelen-UI/master/documentation/images/preview.png"
+ },
+ {
+  "name": "RapidRAW",
+  "url": "https://github.com/CyberTimon/RapidRAW",
+  "repo": "CyberTimon/RapidRAW",
+  "desc": "Non-destructive, GPU-accelerated RAW image editor.",
+  "cat": "Graphics & Design",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 11469,
+  "img": "https://raw.githubusercontent.com/CyberTimon/RapidRAW/assets/.github/assets/editor.jpg"
+ },
+ {
+  "name": "RustyFiles",
+  "url": "https://github.com/gelenmedya/rustyfiles",
+  "repo": "gelenmedya/rustyfiles",
+  "desc": "File manager for Windows and macOS with tabs, dual panes, archives as folders and quick previews.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "note": "",
+  "stars": 5416,
+  "img": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png"
+ },
+ {
+  "name": "Open Video Downloader",
+  "url": "https://github.com/jely2002/youtube-dl-gui",
+  "repo": "jely2002/youtube-dl-gui",
+  "desc": "Cross-platform GUI for youtube-dl built with Tauri and Vue.",
+  "cat": "Tools & Utilities",
+  "sub": "Download Managers",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 9847,
+  "img": "https://raw.githubusercontent.com/jely2002/youtube-dl-gui/v2.0.0/renderer/img/icon.png"
+ },
+ {
+  "name": "OmniGet",
+  "url": "https://github.com/tonhowtf/omniget",
+  "repo": "tonhowtf/omniget",
+  "desc": "Downloader for YouTube, music and online courses with a local MCP server.",
+  "cat": "Tools & Utilities",
+  "sub": "Download Managers",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 14905,
+  "img": "https://raw.githubusercontent.com/tonhowtf/omniget/main/assets/readme/agent-connect.gif"
+ },
+ {
+  "name": "Windhawk",
+  "url": "https://github.com/ramensoftware/windhawk",
+  "repo": "ramensoftware/windhawk",
+  "desc": "Customization marketplace for Windows with community-made mods for the taskbar, Start menu and File Explorer.",
+  "cat": "Tools & Utilities",
+  "sub": "Privacy & Misc",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "stars": 10420,
+  "img": "https://raw.githubusercontent.com/ramensoftware/windhawk/main/screenshot.png"
+ },
+ {
+  "name": "kanata",
+  "url": "https://github.com/jtroo/kanata",
+  "repo": "jtroo/kanata",
+  "desc": "Cross-platform keyboard remapper with layers, tap-hold and macros configured through a text file.",
+  "cat": "Tools & Utilities",
+  "sub": "Input, Remote & Device Control",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 8181,
+  "img": "https://raw.githubusercontent.com/jtroo/kanata/main/assets/kanata-icon.svg"
+ },
+ {
+  "name": "WSL Dashboard",
+  "url": "https://github.com/owu/wsl-dashboard",
+  "repo": "owu/wsl-dashboard",
+  "desc": "Graphical manager to install, list, start, stop, unregister and configure WSL distributions.",
+  "cat": "Development",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "stars": 4256,
+  "img": "https://raw.githubusercontent.com/owu/wsl-dashboard/main/assets/logo/logo.png"
+ },
+ {
+  "name": "Pomotroid",
+  "url": "https://github.com/Splode/pomotroid",
+  "repo": "Splode/pomotroid",
+  "desc": "Pomodoro timer with customizable themes and desktop notifications.",
+  "cat": "Productivity",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 5655,
+  "img": "https://raw.githubusercontent.com/Splode/pomotroid/main/.github/images/pomotroid-screens.png"
+ },
+ {
+  "name": "Lan Mouse",
+  "url": "https://github.com/feschber/lan-mouse",
+  "repo": "feschber/lan-mouse",
+  "desc": "Shares mouse and keyboard between computers over a LAN.",
+  "cat": "Tools & Utilities",
+  "sub": "Input, Remote & Device Control",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 5562
+ },
+ {
+  "name": "Flying Carpet",
+  "url": "https://github.com/spieglt/FlyingCarpet",
+  "repo": "spieglt/FlyingCarpet",
+  "desc": "File transfer between Android, iOS, Linux, macOS and Windows over ad hoc WiFi without network infrastructure.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 5407,
+  "img": "https://raw.githubusercontent.com/spieglt/FlyingCarpet/main/screenshots/app-store.png"
+ },
+ {
+  "name": "ytm-rs",
+  "url": "https://github.com/grapedjuice/ytm-rs",
+  "repo": "grapedjuice/ytm-rs",
+  "desc": "Native YouTube Music desktop client written in Rust without Electron, with synced lyrics and themes.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 4087,
+  "img": "https://raw.githubusercontent.com/grapedjuice/ytm-rs/main/assets/icon/icon.png"
+ },
+ {
+  "name": "Athas",
+  "url": "https://github.com/athasdev/athas",
+  "repo": "athasdev/athas",
+  "desc": "Lightweight cross-platform code editor rendered on the GPU with GPUI, with Git support, AI agents and vim keybindings.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 3320,
+  "img": "https://raw.githubusercontent.com/athasdev/athas/main/.github/assets/screenshot.png"
+ },
+ {
+  "name": "Trippy",
+  "url": "https://github.com/fujiapple852/trippy",
+  "repo": "fujiapple852/trippy",
+  "desc": "A network diagnostic tool combining traceroute and ping in a terminal UI.",
+  "cat": "Tools & Utilities",
+  "sub": "Network & Proxy",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 8251,
+  "img": "https://raw.githubusercontent.com/fujiapple852/trippy/master/docs/src/assets/Trippy-Vertical.svg#gh-light-mode-only"
+ },
+ {
+  "name": "RustNet",
+  "url": "https://github.com/domcyrus/rustnet",
+  "repo": "domcyrus/rustnet",
+  "desc": "A terminal tool that shows which applications are making network connections, with per-process traffic and connection state.",
+  "cat": "Tools & Utilities",
+  "sub": "Network & Proxy",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 5642,
+  "img": "https://raw.githubusercontent.com/domcyrus/rustnet/main/assets/rustnet.gif"
+ },
+ {
+  "name": "ATAC",
+  "url": "https://github.com/Julien-cpsn/ATAC",
+  "repo": "Julien-cpsn/ATAC",
+  "desc": "A terminal-based API client similar to Postman.",
+  "cat": "Tools & Utilities",
+  "sub": "API & Traffic Debugging",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 3761
+ },
+ {
+  "name": "Tokei",
+  "url": "https://github.com/XAMPPRocky/tokei",
+  "repo": "XAMPPRocky/tokei",
+  "desc": "A command-line program that counts lines of code, comments and blanks per language.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 15275,
+  "img": "https://deps.rs/repo/github/XAMPPRocky/tokei/status.svg"
+ },
+ {
+  "name": "EdenExplorer",
+  "url": "https://github.com/mtucciarone/EdenExplorer",
+  "repo": "mtucciarone/EdenExplorer",
+  "desc": "A Windows 11 file explorer written in Rust as a replacement for File Explorer.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "stars": 293,
+  "img": "https://raw.githubusercontent.com/mtucciarone/EdenExplorer/main/appcomparison.png"
+ },
+ {
+  "name": "psmux",
+  "url": "https://github.com/psmux/psmux",
+  "repo": "psmux/psmux",
+  "desc": "A native Windows terminal multiplexer compatible with tmux commands, written in Rust.",
+  "cat": "Tools & Utilities",
+  "sub": "Terminals & SSH",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "stars": 3965,
+  "img": "https://psmux.github.io/media/pstop/pstop-demo.jpg"
+ },
+ {
+  "name": "Warp",
+  "url": "https://github.com/warpdotdev/warp",
+  "repo": "warpdotdev/warp",
+  "desc": "A terminal with built-in AI agent features, with its client source released under AGPL-3.0.",
+  "cat": "Tools & Utilities",
+  "sub": "Terminals & SSH",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 66264,
+  "img": "https://github.com/user-attachments/assets/9976b2da-2edd-4604-a36c-8fd53719c6d4"
+ },
+ {
+  "name": "ouch",
+  "url": "https://github.com/ouch-org/ouch",
+  "repo": "ouch-org/ouch",
+  "desc": "Command-line tool for compressing and decompressing files in many archive formats.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 3995
+ },
+ {
+  "name": "binsider",
+  "url": "https://github.com/orhun/binsider",
+  "repo": "orhun/binsider",
+  "desc": "Terminal UI for statically and dynamically analyzing ELF binaries.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 4546,
+  "img": "https://raw.githubusercontent.com/orhun/binsider/main/website/src/assets/binsider-logo-light.png#gh-light-mode-only"
+ },
+ {
+  "name": "dua",
+  "url": "https://github.com/Byron/dua-cli",
+  "repo": "Byron/dua-cli",
+  "desc": "Interactive terminal tool to view disk space usage and delete unwanted data.",
+  "cat": "Tools & Utilities",
+  "sub": "System Monitors & Disk Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 6658,
+  "img": "https://asciinema.org/a/kDnXUOeqBxZVMoWuFNqzfpeey.svg"
+ },
+ {
+  "name": "Rscoop",
+  "url": "https://github.com/AmarBego/Rscoop",
+  "repo": "AmarBego/Rscoop",
+  "desc": "Graphical front end for the Scoop package manager on Windows.",
+  "cat": "Tools & Utilities",
+  "sub": "System Monitors & Disk Tools",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "stars": 117,
+  "img": "https://raw.githubusercontent.com/AmarBego/Rscoop/main/pics/logo.png"
+ },
+ {
+  "name": "sfsu",
+  "url": "https://github.com/winpax/sfsu",
+  "repo": "winpax/sfsu",
+  "desc": "Fast command-line implementation of Scoop package manager commands.",
+  "cat": "Tools & Utilities",
+  "sub": "Git, DevOps & Code Search",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "stars": 266,
+  "img": "https://deps.rs/repo/github/winpax/sfsu/status.svg"
+ },
+ {
+  "name": "Ludusavi",
+  "url": "https://github.com/mtkennerly/ludusavi",
+  "repo": "mtkennerly/ludusavi",
+  "desc": "Backup tool for PC game saves with GUI and CLI.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 6678,
+  "img": "https://raw.githubusercontent.com/mtkennerly/ludusavi/master/docs/demo-gui.gif"
+ },
+ {
+  "name": "dust",
+  "url": "https://github.com/bootandy/dust",
+  "repo": "bootandy/dust",
+  "desc": "Disk usage tool, a more intuitive du with a directory tree and bar chart.",
+  "cat": "Tools & Utilities",
+  "sub": "System Monitors & Disk Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 12957,
+  "img": "https://raw.githubusercontent.com/bootandy/dust/master/media/demo.gif"
+ },
+ {
+  "name": "broot",
+  "url": "https://github.com/Canop/broot",
+  "repo": "Canop/broot",
+  "desc": "Terminal file manager for navigating directory trees with fuzzy search.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 13337,
+  "img": "https://raw.githubusercontent.com/Canop/broot/main/website/src/img/20241027-cows.png"
+ },
+ {
+  "name": "ast-grep",
+  "url": "https://github.com/ast-grep/ast-grep",
+  "repo": "ast-grep/ast-grep",
+  "desc": "CLI tool for structural code search, lint and rewriting using AST patterns.",
+  "cat": "Tools & Utilities",
+  "sub": "Git, DevOps & Code Search",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 17086,
+  "img": "https://ast-grep.github.io/image/search-replace.png"
+ },
+ {
+  "name": "uutils coreutils",
+  "url": "https://github.com/uutils/coreutils",
+  "repo": "uutils/coreutils",
+  "desc": "Cross-platform Rust rewrite of the GNU coreutils command-line utilities.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 24488,
+  "img": "https://raw.githubusercontent.com/uutils/coreutils/main/docs/src/logo.svg"
+ },
+ {
+  "name": "tealdeer",
+  "url": "https://github.com/tealdeer-rs/tealdeer",
+  "repo": "tealdeer-rs/tealdeer",
+  "desc": "Fast tldr client that shows simplified community-maintained command-line help pages.",
+  "cat": "Tools & Utilities",
+  "sub": "Terminals & SSH",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 6721,
+  "img": "https://raw.githubusercontent.com/tealdeer-rs/tealdeer/main/docs/src/screenshot-default.png"
+ },
+ {
+  "name": "hyperfine",
+  "url": "https://github.com/sharkdp/hyperfine",
+  "repo": "sharkdp/hyperfine",
+  "desc": "Command-line benchmarking tool with statistical analysis over multiple runs.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 29553,
+  "img": "https://github.com/user-attachments/assets/9a5a45d3-df3f-4e0e-8cc9-5d8153f39e48"
+ },
+ {
+  "name": "just",
+  "url": "https://github.com/casey/just",
+  "repo": "casey/just",
+  "desc": "Command runner that executes project recipes defined in a justfile.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 37117,
+  "img": "https://raw.githubusercontent.com/casey/just/master/etc/screenshot.png"
+ },
+ {
+  "name": "spotify-player",
+  "url": "https://github.com/aome510/spotify-player",
+  "repo": "aome510/spotify-player",
+  "desc": "Terminal Spotify player with a TUI and Spotify Connect support.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 7352,
+  "img": "https://github.com/user-attachments/assets/8c21c1b0-5276-4a9e-b719-e0c2bd555537"
+ },
+ {
+  "name": "gping",
+  "url": "https://github.com/orf/gping",
+  "repo": "orf/gping",
+  "desc": "Ping tool that plots latency to hosts as a live terminal graph.",
+  "cat": "Tools & Utilities",
+  "sub": "Network & Proxy",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 12769,
+  "img": "https://raw.githubusercontent.com/orf/gping/main/images/readme-example.gif"
  }
 ]
