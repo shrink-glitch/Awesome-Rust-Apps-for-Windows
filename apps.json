@@ -10,20 +10,22 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Privacy & Misc"
  },
  {
   "name": "Another",
   "url": "https://github.com/Zfinix/another",
   "repo": "Zfinix/another",
-  "desc": "Mirror and control Android phones on macOS, with an MCP server for AI agents.",
+  "desc": "Mirror and control Android phones from your desktop, with an MCP server for AI agents.",
   "cat": "Tools & Utilities",
   "platforms": [
    "Windows",
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "Windows support experimental",
+  "sub": "Input, Remote & Device Control"
  },
  {
   "name": "Clickless",
@@ -36,7 +38,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Input, Remote & Device Control"
  },
  {
   "name": "FlashTester",
@@ -48,7 +51,8 @@
    "Windows",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "System Monitors & Disk Tools"
  },
  {
   "name": "flipfile",
@@ -61,7 +65,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "File, Media & Document Tools"
  },
  {
   "name": "MDowser",
@@ -74,7 +79,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Browsers & Link Routing"
  },
  {
   "name": "Look",
@@ -87,7 +93,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Launchers, Docks & Clipboard"
  },
  {
   "name": "Git Agent",
@@ -100,7 +107,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Git, DevOps & Code Search"
  },
  {
   "name": "GitScry",
@@ -113,7 +121,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Git, DevOps & Code Search"
  },
  {
   "name": "JET.Pilot",
@@ -126,7 +135,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Git, DevOps & Code Search"
  },
  {
   "name": "StoneSVN",
@@ -139,20 +149,22 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Git, DevOps & Code Search"
  },
  {
   "name": "Dashledge",
   "url": "https://github.com/dgruhin-hrizn/dashledge",
   "repo": "dgruhin-hrizn/dashledge",
-  "desc": "Live widgets for the Mac desktop and the CORSAIR XENEON EDGE touchscreen.",
+  "desc": "Touch dashboard with live widgets for the CORSAIR XENEON EDGE screen.",
   "cat": "Tools & Utilities",
   "platforms": [
    "Windows",
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Launchers, Docks & Clipboard"
  },
  {
   "name": "Donut Browser",
@@ -165,7 +177,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Browsers & Link Routing"
  },
  {
   "name": "dowse",
@@ -178,7 +191,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Git, DevOps & Code Search"
  },
  {
   "name": "EasyAlias",
@@ -191,7 +205,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Git, DevOps & Code Search"
  },
  {
   "name": "Ebb",
@@ -204,7 +219,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "System Monitors & Disk Tools"
  },
  {
   "name": "EcoPaste",
@@ -216,7 +232,8 @@
    "Windows",
    "macOS"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Launchers, Docks & Clipboard"
  },
  {
   "name": "Kopi",
@@ -228,7 +245,8 @@
    "Windows",
    "macOS"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Launchers, Docks & Clipboard"
  },
  {
   "name": "Lap",
@@ -241,7 +259,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "File, Media & Document Tools"
  },
  {
   "name": "Librium",
@@ -254,7 +273,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "API & Traffic Debugging"
  },
  {
   "name": "LinkUnbound",
@@ -267,7 +287,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Browsers & Link Routing"
  },
  {
   "name": "MagicInput",
@@ -280,7 +301,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Input, Remote & Device Control"
  },
  {
   "name": "SideX",
@@ -293,7 +315,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Code Editors & IDEs"
  },
  {
   "name": "FluxDown",
@@ -306,7 +329,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Download Managers"
  },
  {
   "name": "Zephyr",
@@ -319,7 +343,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Network & Proxy"
  },
  {
   "name": "Clash of Rust",
@@ -332,7 +357,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Network & Proxy"
  },
  {
   "name": "Clash Verge",
@@ -345,7 +371,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Network & Proxy"
  },
  {
   "name": "Crossbow",
@@ -358,7 +385,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Network & Proxy"
  },
  {
   "name": "PinkDown",
@@ -370,7 +398,8 @@
    "Windows",
    "macOS"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Notes, Tasks & Mail"
  },
  {
   "name": "Prism",
@@ -383,7 +412,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Download Managers"
  },
  {
   "name": "OpenTypeless",
@@ -396,7 +426,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Input, Remote & Device Control"
  },
  {
   "name": "RustCast",
@@ -408,7 +439,8 @@
    "Windows",
    "macOS"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Launchers, Docks & Clipboard"
  },
  {
   "name": "NeoHtop",
@@ -421,7 +453,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "System Monitors & Disk Tools"
  },
  {
   "name": "Tarn",
@@ -434,20 +467,22 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Browsers & Link Routing"
  },
  {
   "name": "tern",
   "url": "https://github.com/your-moon/tern",
   "repo": "your-moon/tern",
-  "desc": "A native SSH client for macOS with saved hosts, SFTP, splits, and snippets.",
+  "desc": "A native SSH client with saved hosts, SFTP, splits, and snippets.",
   "cat": "Tools & Utilities",
   "platforms": [
    "Windows",
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "Windows build is a preview",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "ThinkTerm",
@@ -460,7 +495,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "TMOP",
@@ -473,7 +509,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "System Monitors & Disk Tools"
  },
  {
   "name": "todofy",
@@ -486,7 +523,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Notes, Tasks & Mail"
  },
  {
   "name": "Trinidad Head",
@@ -499,7 +537,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "TunnelFlow",
@@ -512,20 +551,22 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "DayApp",
   "url": "https://github.com/faraz-35/dayapp",
   "repo": "faraz-35/dayapp",
-  "desc": "A native macOS today list with auto-journaling that logs every action you take.",
+  "desc": "A native today list with auto-journaling that logs every action you take.",
   "cat": "Tools & Utilities",
   "platforms": [
    "Windows",
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Notes, Tasks & Mail"
  },
  {
   "name": "Whilo Trace",
@@ -538,7 +579,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Network & Proxy"
  },
  {
   "name": "Wu",
@@ -551,7 +593,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Code Editors & IDEs"
  },
  {
   "name": "OpenIDEA",
@@ -564,7 +607,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Code Editors & IDEs"
  },
  {
   "name": "OpenLogi",
@@ -577,7 +621,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Input, Remote & Device Control"
  },
  {
   "name": "OpenRage",
@@ -590,7 +635,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Privacy & Misc"
  },
  {
   "name": "rigtop",
@@ -603,7 +649,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "System Monitors & Disk Tools"
  },
  {
   "name": "RSSH",
@@ -616,7 +663,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "ShellRS",
@@ -629,7 +677,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "SSHFire",
@@ -642,7 +691,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "ProxyCrab",
@@ -655,7 +705,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "API & Traffic Debugging"
  },
  {
   "name": "disktree",
@@ -668,7 +719,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "System Monitors & Disk Tools"
  },
  {
   "name": "Beav",
@@ -681,7 +733,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Privacy & Misc"
  },
  {
   "name": "SquirrelDisk",
@@ -694,7 +747,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "System Monitors & Disk Tools"
  },
  {
   "name": "TreeMap",
@@ -707,7 +761,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "System Monitors & Disk Tools"
  },
  {
   "name": "Sniffnet",
@@ -720,7 +775,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Network & Proxy"
  },
  {
   "name": "Flectar Mail",
@@ -733,7 +789,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Notes, Tasks & Mail"
  },
  {
   "name": "buffTerm",
@@ -745,7 +802,8 @@
    "Windows",
    "macOS"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "con",
@@ -758,7 +816,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "tty7",
@@ -771,7 +830,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "MangoDisk",
@@ -784,7 +844,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "System Monitors & Disk Tools"
  },
  {
   "name": "Panoply",
@@ -797,7 +858,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "File, Media & Document Tools"
  },
  {
   "name": "Pebrel",
@@ -810,20 +872,22 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "Herdr",
   "url": "https://github.com/penso/herdr-gpui",
   "repo": "penso/herdr-gpui",
-  "desc": "A native macOS client for viewing terminal sessions, workspaces, and agent activity.",
+  "desc": "A native client for viewing terminal sessions, workspaces, and agent activity.",
   "cat": "Tools & Utilities",
   "platforms": [
    "Windows",
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "Folyn",
@@ -835,7 +899,8 @@
    "Windows",
    "macOS"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Notes, Tasks & Mail"
  },
  {
   "name": "VisiGrid",
@@ -848,19 +913,21 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Notes, Tasks & Mail"
  },
  {
   "name": "Brink",
   "url": "https://github.com/StepanBlaha/Brink",
   "repo": "StepanBlaha/Brink",
-  "desc": "A notch on your Mac's screen edge keeping Notion pages and tasks one hover away.",
+  "desc": "A screen-edge notch keeping Notion pages and tasks one hover away.",
   "cat": "Tools & Utilities",
   "platforms": [
    "Windows",
    "macOS"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Notes, Tasks & Mail"
  },
  {
   "name": "Cyber API",
@@ -873,7 +940,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "API & Traffic Debugging"
  },
  {
   "name": "Yaak",
@@ -886,7 +954,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "API & Traffic Debugging"
  },
  {
   "name": "Oryxis",
@@ -899,7 +968,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Terminals & SSH"
  },
  {
   "name": "HopToDesk",
@@ -912,20 +982,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
- },
- {
-  "name": "JET Pilot",
-  "url": "https://github.com/unxsist/jet-pilot",
-  "repo": "unxsist/jet-pilot",
-  "desc": "A native Kubernetes desktop client that manages every cluster and cloud account in one place.",
-  "cat": "Tools & Utilities",
-  "platforms": [
-   "Windows",
-   "macOS",
-   "Linux"
-  ],
-  "note": ""
+  "note": "",
+  "sub": "Input, Remote & Device Control"
  },
  {
   "name": "workbuddy-switch",
@@ -938,7 +996,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Privacy & Misc"
  },
  {
   "name": "smabar",
@@ -951,7 +1010,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Launchers, Docks & Clipboard"
  },
  {
   "name": "Markview",
@@ -964,7 +1024,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Notes, Tasks & Mail"
  },
  {
   "name": "MetaClean",
@@ -977,7 +1038,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "File, Media & Document Tools"
  },
  {
   "name": "Multron Download Manager",
@@ -990,7 +1052,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
+  "note": "",
+  "sub": "Download Managers"
  },
  {
   "name": "Zond",
@@ -1003,20 +1066,8 @@
    "macOS",
    "Linux"
   ],
-  "note": ""
- },
- {
-  "name": "Panoply",
-  "url": "https://github.com/anzal1/panoply",
-  "repo": "anzal1/panoply",
-  "desc": "A desktop app with PDF, image, video and audio tools, OCR and ID photos that run on your device.",
-  "cat": "Tools & Utilities",
-  "platforms": [
-   "Windows",
-   "macOS",
-   "Linux"
-  ],
-  "note": ""
+  "note": "",
+  "sub": "Network & Proxy"
  },
  {
   "name": "Aster Mail",

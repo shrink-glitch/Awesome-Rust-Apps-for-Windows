@@ -1,8 +1,8 @@
 # Awesome Open-Source Rust Apps for Windows
 
-A curated list of **193 open-source Rust apps that run on Windows**, filtered from [awesome-rust-apps](https://github.com/jaywcjlove/awesome-rust-apps) (snapshot: December 2026).
+A curated list of **191 open-source Rust apps that run on Windows**, filtered from [awesome-rust-apps](https://github.com/jaywcjlove/awesome-rust-apps) (snapshot: December 2026).
 
-**Browse it as a searchable site:** https://shrink-glitch.github.io/awesome-open-source-rust-apps-for-windows/
+**Browse it as a searchable site:** https://shrink-glitch.github.io/Awesome-Rust-Apps-for-Windows/
 
 ## How apps were selected
 
@@ -10,7 +10,7 @@ Each app's README was checked for real Windows support: a Windows installer (`.e
 
 ## Contents
 
-- [Tools & Utilities](#tools--utilities) (79)
+- [Tools & Utilities](#tools--utilities) (77)
 - [Communication](#communication) (2)
 - [Cloud Storage](#cloud-storage) (3)
 - [Database](#database) (5)
@@ -27,85 +27,135 @@ Each app's README was checked for real Windows support: a Windows installer (`.e
 
 ## Tools & Utilities
 
-- [404ME](https://github.com/DamienDrash/404me) - A local desktop app and CLI (alpha) that drafts GDPR objection and erasure requests to data brokers and people-search sites, tracks deadlines and prepares reminders and complaints to data protection authorities. `Windows · macOS · Linux`
-- [Another](https://github.com/Zfinix/another) - Mirror and control Android phones on macOS, with an MCP server for AI agents. `Windows · macOS · Linux`
-- [Beav](https://github.com/Jamailar/Beav) - AI workspace for Xiaohongshu research, asset management, and content creation. `Windows · macOS · Linux`
-- [Brink](https://github.com/StepanBlaha/Brink) - A notch on your Mac's screen edge keeping Notion pages and tasks one hover away. `Windows · macOS`
+- [Terminals & SSH](#terminals--ssh) (13)
+- [Network & Proxy](#network--proxy) (7)
+- [API & Traffic Debugging](#api--traffic-debugging) (4)
+- [System Monitors & Disk Tools](#system-monitors--disk-tools) (9)
+- [Download Managers](#download-managers) (3)
+- [Git, DevOps & Code Search](#git-devops--code-search) (6)
+- [Code Editors & IDEs](#code-editors--ides) (3)
+- [Browsers & Link Routing](#browsers--link-routing) (4)
+- [Launchers, Docks & Clipboard](#launchers-docks--clipboard) (6)
+- [Input, Remote & Device Control](#input-remote--device-control) (6)
+- [File, Media & Document Tools](#file-media--document-tools) (4)
+- [Notes, Tasks & Mail](#notes-tasks--mail) (8)
+- [Privacy & Misc](#privacy--misc) (4)
+
+### Terminals & SSH
+
 - [buffTerm](https://github.com/shaguocgl/buff-term) - AI-powered desktop SSH manager for natural-language server management. `Windows · macOS`
-- [Clash of Rust](https://github.com/Fu021/Clash-of-Rust) - A cross-platform Mihomo proxy client for desktop and Android. `Windows · macOS · Linux`
-- [Clash Verge](https://github.com/clash-verge-rev/clash-verge-rev) - A cross-platform Clash Meta GUI client for Windows, macOS, and Linux. `Windows · macOS · Linux`
-- [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven pointer control with nested target grids and Vim-style cursor movement. `Windows · macOS · Linux`
 - [con](https://github.com/nowledge-co/con-terminal) - A GPU-accelerated terminal emulator with a terminal-native AI harness. `Windows · macOS · Linux`
-- [Crossbow](https://github.com/Richard-Zhang1019/Crossbow) - A desktop proxy client for macOS and Windows with Mihomo and sing-box support. `Windows · macOS · Linux`
-- [Cyber API](https://github.com/vicanso/cyberapi) - A native desktop client for sending and debugging API requests. `Windows · macOS · Linux`
-- [Dashledge](https://github.com/dgruhin-hrizn/dashledge) - Live widgets for the Mac desktop and the CORSAIR XENEON EDGE touchscreen. `Windows · macOS · Linux`
-- [DayApp](https://github.com/faraz-35/dayapp) - A native macOS today list with auto-journaling that logs every action you take. `Windows · macOS · Linux`
-- [disktree](https://github.com/tobi/disktree) - A disk usage visualizer that renders nested rectangles sized by actual space. `Windows · macOS · Linux`
-- [Donut Browser](https://github.com/donutbrowser/donutbrowser) - A cross-platform browser for managing isolated profiles and accounts. `Windows · macOS · Linux`
-- [dowse](https://github.com/HenryZhang-ZHY/dowse) - Search code across many local repositories at once, from desktop or CLI. `Windows · macOS · Linux`
-- [EasyAlias](https://github.com/hannesgnann-hub/easyalias) - A cross-platform CLI tool for managing command aliases and automating commands. `Windows · macOS · Linux`
-- [Ebb](https://github.com/ege-arhan/ebb) - Cross-platform disk cleaner with AI-assisted cleanup plans; it never deletes files without approval. `Windows · macOS · Linux`
-- [EcoPaste](https://github.com/EcoPasteHub/EcoPaste#ecopaste) - A local-first clipboard manager for macOS and Windows. `Windows · macOS`
-- [FlashTester](https://github.com/Dissimilis/FlashTester) - Tests USB drives, SD cards, and disks for fake capacity, data loss, and speed. `Windows · Linux`
-- [Flectar Mail](https://github.com/flectar/mail) - Offline-first mail, calendar, and contacts client. `Windows · macOS · Linux`
-- [flipfile](https://github.com/wcksnrdn/flipfile) - A desktop file converter for images, PDFs, Office documents, and media. `Windows · macOS · Linux`
-- [FluxDown](https://github.com/zerx-lab/FluxDown) - Multi-protocol downloader for HTTP, BitTorrent, ED2K, and streaming. `Windows · macOS · Linux`
-- [Folyn](https://github.com/linyimin0812/folyn) - A local-first knowledge workspace supporting markdown, whiteboard, ER diagrams, and plugins. `Windows · macOS`
-- [Git Agent](https://github.com/adoin/git-Agent) - A cross-platform native Git client. `Windows · macOS · Linux`
-- [GitScry](https://github.com/WodenJay/GitScry) - Turns local Git history into a searchable memory of how a codebase evolved. `Windows · macOS · Linux`
-- [Herdr](https://github.com/penso/herdr-gpui) - A native macOS client for viewing terminal sessions, workspaces, and agent activity. `Windows · macOS · Linux`
-- [HopToDesk](https://gitlab.com/hoptodesk/hoptodesk) - A free remote access platform for connecting to and managing devices. `Windows · macOS · Linux`
-- [JET Pilot](https://github.com/unxsist/jet-pilot) - A native Kubernetes desktop client that manages every cluster and cloud account in one place. `Windows · macOS · Linux`
-- [JET.Pilot](https://github.com/unxsist/jet-pilot) - A native desktop client for managing Kubernetes clusters and cloud accounts. `Windows · macOS · Linux`
-- [Kopi](https://github.com/code-devanshu/kopi) - An open-source clipboard manager for syncing copied content across computers. `Windows · macOS`
-- [Lap](https://github.com/julyx10/lap) - Local photo manager with AI search and media support. `Windows · macOS · Linux`
-- [Librium](https://github.com/Daloshka/Librium) - A desktop HTTP, HTTPS, and WebSocket inspector with request history. `Windows · macOS · Linux`
-- [LinkUnbound](https://github.com/rgdevment/LinkUnbound) - A browser picker that routes links by site, app, or browser profile. `Windows · macOS · Linux`
-- [Look](https://github.com/kunkka19xx/look) - Keyboard-first desktop launcher with offline search. `Windows · macOS · Linux`
-- [MagicInput](https://github.com/betoxf/Magicinput) - A cross-platform keyboard and mouse sharing tool for controlling Mac and Windows PCs. `Windows · macOS · Linux`
-- [MangoDisk](https://github.com/harry0703/MangoDisk) - Disk cleanup, storage analysis, and privacy protection for macOS, Windows, and Linux. `Windows · macOS · Linux`
-- [Markview](https://github.com/szdytom/markview) - A fast, native Markdown reader with publication-quality typography that renders math, code and tables without a browser or WebView. `Windows · macOS · Linux`
-- [MDowser](https://github.com/MDowser/MDowser) - A fast, lightweight, cross-platform browser for Markdown sites over HTTPS and local files, rendered natively without a webview or JavaScript execution. `Windows · macOS · Linux`
-- [MetaClean](https://github.com/Moresyl/metaclean) - A local tool that removes private metadata from files before sharing. `Windows · macOS · Linux`
-- [Multron Download Manager](https://github.com/Multron-Community/Multron-Download-Manager) - A cross-platform download manager for files, online videos, and torrents. `Windows · macOS · Linux`
-- [NeoHtop](https://github.com/Abdenasser/neohtop) - A lightweight cross-platform system monitor with process management. `Windows · macOS · Linux`
-- [OpenIDEA](https://github.com/l0ng-ai/openidea) - An IntelliJ-style IDE for editing and managing code projects. `Windows · macOS · Linux`
-- [OpenLogi](https://github.com/AprilNEA/OpenLogi) - Open-source Logitech mouse configurator for buttons, DPI, and SmartShift. `Windows · macOS · Linux`
-- [OpenRage](https://github.com/ragetools/openrage) - An open-source resource editor and modding tool for Rockstar games. `Windows · macOS · Linux`
-- [OpenTypeless](https://github.com/tover0314-w/opentypeless) - A cross-platform desktop tool for global AI voice input. `Windows · macOS · Linux`
+- [Herdr](https://github.com/penso/herdr-gpui) - A native client for viewing terminal sessions, workspaces, and agent activity. `Windows · macOS · Linux`
 - [Oryxis](https://github.com/wilsonglasser/oryxis) - A modern SSH client and terminal with an encrypted vault, SFTP, and port forwarding. `Windows · macOS · Linux`
-- [Panoply](https://github.com/anzal1/panoply) - An offline file toolkit for PDFs, images, video, audio, OCR, and ID photos. `Windows · macOS · Linux`
-- [Panoply](https://github.com/anzal1/panoply) - A desktop app with PDF, image, video and audio tools, OCR and ID photos that run on your device. `Windows · macOS · Linux`
 - [Pebrel](https://github.com/Kuddev/pebrel) - A GPU-accelerated terminal with SSH workspaces and first-class AI CLI workflows. `Windows · macOS · Linux`
-- [PinkDown](https://github.com/3xian/PinkDown) - A native split-pane Markdown editor and reader with instant startup. `Windows · macOS`
-- [Prism](https://github.com/FortoGraphy/prism-download-manager) - A cross-platform download manager for Windows, macOS, and Linux. `Windows · macOS · Linux`
-- [ProxyCrab](https://github.com/Yricky/proxycrab) - An HTTP/HTTPS traffic inspector and debugger with Lua scripting and session sharing. `Windows · macOS · Linux`
-- [rigtop](https://github.com/akivajp/rigtop) - System monitor for workstations, laptops and NAS, with TUI and GUI. `Windows · macOS · Linux`
 - [RSSH](https://github.com/rssh-org/rssh) - A cross-platform SSH workspace with SFTP, containers, Kubernetes, and AI-assisted operations. `Windows · macOS · Linux`
-- [RustCast](https://github.com/unsecretised/rustcast) - Fast launcher for apps, tools, and workflows. `Windows · macOS`
 - [ShellRS](https://github.com/since2006/shell-rs) - A cross-platform SSH client with GPU-rendered UI, host management, SFTP, and port forwarding. `Windows · macOS · Linux`
-- [SideX](https://github.com/Sidenai/sidex) - A lightweight, cross-platform VS Code alternative. `Windows · macOS · Linux`
-- [smabar](https://github.com/PleasePrompto/smabar) - A screen-edge app dock for apps, files, and websites, extendable with plugins. `Windows · macOS · Linux`
-- [Sniffnet](https://github.com/GyulyVGC/sniffnet) - A cross-platform app to comfortably monitor your network traffic. `Windows · macOS · Linux`
-- [SquirrelDisk](https://github.com/adileo/squirreldisk) - A fast, cross-platform disk space analyzer with safe cleanup. `Windows · macOS · Linux`
 - [SSHFire](https://github.com/aralozaltin/sshfire) - A desktop SSH client with saved servers, tabbed terminals, SFTP, and live server metrics. `Windows · macOS · Linux`
-- [StoneSVN](https://github.com/firzen/StoneSVN) - A cross-platform SVN client for reviewing changes and managing partial commits. `Windows · macOS · Linux`
-- [Tarn](https://github.com/Quavon-dev/tarn-browser) - A privacy-first, keyboard-driven browser with profiles, tab management, themes, and AI assistance. `Windows · macOS · Linux`
-- [tern](https://github.com/your-moon/tern) - A native SSH client for macOS with saved hosts, SFTP, splits, and snippets. `Windows · macOS · Linux`
+- [tern](https://github.com/your-moon/tern) - A native SSH client with saved hosts, SFTP, splits, and snippets. `Windows · macOS · Linux` _(Windows build is a preview)_
 - [ThinkTerm](https://github.com/RoversX/ThinkTerm) - A terminal with persistent sessions and AI agent support across devices. `Windows · macOS · Linux`
-- [TMOP](https://github.com/tekikaito/tmop) - A cross-platform task manager and hardware performance monitor for Windows, Linux, and macOS. `Windows · macOS · Linux`
-- [todofy](https://github.com/salarzeidanlou/todofy) - Task manager with smart lists, recurring tasks, Pomodoro, reminders, and tray support. `Windows · macOS · Linux`
-- [TreeMap](https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer) - A cross-platform disk space visualizer with charts, treemap views, and file cleanup. `Windows · macOS · Linux`
 - [Trinidad Head](https://github.com/nicedreamzapp/trinidad-head) - A cross-platform terminal with neon glass windows and AI agent support. `Windows · macOS · Linux`
 - [tty7](https://github.com/l0ng-ai/tty7) - A terminal workbench with persistent sessions, SSH, and coding agent support. `Windows · macOS · Linux`
 - [TunnelFlow](https://github.com/XRSec/TunnelFlow) - Cross-platform SSH tunnel and port forwarding manager. `Windows · macOS · Linux`
-- [VisiGrid](https://github.com/VisiGrid/VisiGrid) - A fast, keyboard-first, local-only spreadsheet with a shared CLI formula engine. `Windows · macOS · Linux`
+
+### Network & Proxy
+
+- [Clash of Rust](https://github.com/Fu021/Clash-of-Rust) - A cross-platform Mihomo proxy client for desktop and Android. `Windows · macOS · Linux`
+- [Clash Verge](https://github.com/clash-verge-rev/clash-verge-rev) - A cross-platform Clash Meta GUI client for Windows, macOS, and Linux. `Windows · macOS · Linux`
+- [Crossbow](https://github.com/Richard-Zhang1019/Crossbow) - A desktop proxy client for macOS and Windows with Mihomo and sing-box support. `Windows · macOS · Linux`
+- [Sniffnet](https://github.com/GyulyVGC/sniffnet) - A cross-platform app to comfortably monitor your network traffic. `Windows · macOS · Linux`
 - [Whilo Trace](https://github.com/Whilo-Labs/whilo-trace) - Network diagnostic tool for tracing routes and monitoring latency and packet loss. `Windows · macOS · Linux`
-- [workbuddy-switch](https://github.com/changexbc/workbuddy-switch) - A desktop app for switching WorkBuddy/CodeBuddy accounts, with credit monitoring and auto check-in. `Windows · macOS · Linux`
-- [Wu](https://github.com/farshed/wu) - A fast, lightweight native code editor focused on core editing. `Windows · macOS · Linux`
-- [Yaak](https://github.com/mountain-loop/yaak) - A desktop API client for REST, GraphQL, WebSocket, SSE, and gRPC. `Windows · macOS · Linux`
 - [Zephyr](https://github.com/Juwan-Hwang/Zephyr) - A cross-platform Mihomo (Clash Meta) desktop proxy client. `Windows · macOS · Linux`
 - [Zond](https://github.com/zond-rs/zond) - Network scanner for discovering hosts, ports, services, and patched distro vulnerabilities. `Windows · macOS · Linux`
+
+### API & Traffic Debugging
+
+- [Cyber API](https://github.com/vicanso/cyberapi) - A native desktop client for sending and debugging API requests. `Windows · macOS · Linux`
+- [Librium](https://github.com/Daloshka/Librium) - A desktop HTTP, HTTPS, and WebSocket inspector with request history. `Windows · macOS · Linux`
+- [ProxyCrab](https://github.com/Yricky/proxycrab) - An HTTP/HTTPS traffic inspector and debugger with Lua scripting and session sharing. `Windows · macOS · Linux`
+- [Yaak](https://github.com/mountain-loop/yaak) - A desktop API client for REST, GraphQL, WebSocket, SSE, and gRPC. `Windows · macOS · Linux`
+
+### System Monitors & Disk Tools
+
+- [disktree](https://github.com/tobi/disktree) - A disk usage visualizer that renders nested rectangles sized by actual space. `Windows · macOS · Linux`
+- [Ebb](https://github.com/ege-arhan/ebb) - Cross-platform disk cleaner with AI-assisted cleanup plans; it never deletes files without approval. `Windows · macOS · Linux`
+- [FlashTester](https://github.com/Dissimilis/FlashTester) - Tests USB drives, SD cards, and disks for fake capacity, data loss, and speed. `Windows · Linux`
+- [MangoDisk](https://github.com/harry0703/MangoDisk) - Disk cleanup, storage analysis, and privacy protection for macOS, Windows, and Linux. `Windows · macOS · Linux`
+- [NeoHtop](https://github.com/Abdenasser/neohtop) - A lightweight cross-platform system monitor with process management. `Windows · macOS · Linux`
+- [rigtop](https://github.com/akivajp/rigtop) - System monitor for workstations, laptops and NAS, with TUI and GUI. `Windows · macOS · Linux`
+- [SquirrelDisk](https://github.com/adileo/squirreldisk) - A fast, cross-platform disk space analyzer with safe cleanup. `Windows · macOS · Linux`
+- [TMOP](https://github.com/tekikaito/tmop) - A cross-platform task manager and hardware performance monitor for Windows, Linux, and macOS. `Windows · macOS · Linux`
+- [TreeMap](https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer) - A cross-platform disk space visualizer with charts, treemap views, and file cleanup. `Windows · macOS · Linux`
+
+### Download Managers
+
+- [FluxDown](https://github.com/zerx-lab/FluxDown) - Multi-protocol downloader for HTTP, BitTorrent, ED2K, and streaming. `Windows · macOS · Linux`
+- [Multron Download Manager](https://github.com/Multron-Community/Multron-Download-Manager) - A cross-platform download manager for files, online videos, and torrents. `Windows · macOS · Linux`
+- [Prism](https://github.com/FortoGraphy/prism-download-manager) - A cross-platform download manager for Windows, macOS, and Linux. `Windows · macOS · Linux`
+
+### Git, DevOps & Code Search
+
+- [dowse](https://github.com/HenryZhang-ZHY/dowse) - Search code across many local repositories at once, from desktop or CLI. `Windows · macOS · Linux`
+- [EasyAlias](https://github.com/hannesgnann-hub/easyalias) - A cross-platform CLI tool for managing command aliases and automating commands. `Windows · macOS · Linux`
+- [Git Agent](https://github.com/adoin/git-Agent) - A cross-platform native Git client. `Windows · macOS · Linux`
+- [GitScry](https://github.com/WodenJay/GitScry) - Turns local Git history into a searchable memory of how a codebase evolved. `Windows · macOS · Linux`
+- [JET.Pilot](https://github.com/unxsist/jet-pilot) - A native desktop client for managing Kubernetes clusters and cloud accounts. `Windows · macOS · Linux`
+- [StoneSVN](https://github.com/firzen/StoneSVN) - A cross-platform SVN client for reviewing changes and managing partial commits. `Windows · macOS · Linux`
+
+### Code Editors & IDEs
+
+- [OpenIDEA](https://github.com/l0ng-ai/openidea) - An IntelliJ-style IDE for editing and managing code projects. `Windows · macOS · Linux`
+- [SideX](https://github.com/Sidenai/sidex) - A lightweight, cross-platform VS Code alternative. `Windows · macOS · Linux`
+- [Wu](https://github.com/farshed/wu) - A fast, lightweight native code editor focused on core editing. `Windows · macOS · Linux`
+
+### Browsers & Link Routing
+
+- [Donut Browser](https://github.com/donutbrowser/donutbrowser) - A cross-platform browser for managing isolated profiles and accounts. `Windows · macOS · Linux`
+- [LinkUnbound](https://github.com/rgdevment/LinkUnbound) - A browser picker that routes links by site, app, or browser profile. `Windows · macOS · Linux`
+- [MDowser](https://github.com/MDowser/MDowser) - A fast, lightweight, cross-platform browser for Markdown sites over HTTPS and local files, rendered natively without a webview or JavaScript execution. `Windows · macOS · Linux`
+- [Tarn](https://github.com/Quavon-dev/tarn-browser) - A privacy-first, keyboard-driven browser with profiles, tab management, themes, and AI assistance. `Windows · macOS · Linux`
+
+### Launchers, Docks & Clipboard
+
+- [Dashledge](https://github.com/dgruhin-hrizn/dashledge) - Touch dashboard with live widgets for the CORSAIR XENEON EDGE screen. `Windows · macOS · Linux`
+- [EcoPaste](https://github.com/EcoPasteHub/EcoPaste#ecopaste) - A local-first clipboard manager for macOS and Windows. `Windows · macOS`
+- [Kopi](https://github.com/code-devanshu/kopi) - An open-source clipboard manager for syncing copied content across computers. `Windows · macOS`
+- [Look](https://github.com/kunkka19xx/look) - Keyboard-first desktop launcher with offline search. `Windows · macOS · Linux`
+- [RustCast](https://github.com/unsecretised/rustcast) - Fast launcher for apps, tools, and workflows. `Windows · macOS`
+- [smabar](https://github.com/PleasePrompto/smabar) - A screen-edge app dock for apps, files, and websites, extendable with plugins. `Windows · macOS · Linux`
+
+### Input, Remote & Device Control
+
+- [Another](https://github.com/Zfinix/another) - Mirror and control Android phones from your desktop, with an MCP server for AI agents. `Windows · macOS · Linux` _(Windows support experimental)_
+- [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven pointer control with nested target grids and Vim-style cursor movement. `Windows · macOS · Linux`
+- [HopToDesk](https://gitlab.com/hoptodesk/hoptodesk) - A free remote access platform for connecting to and managing devices. `Windows · macOS · Linux`
+- [MagicInput](https://github.com/betoxf/Magicinput) - A cross-platform keyboard and mouse sharing tool for controlling Mac and Windows PCs. `Windows · macOS · Linux`
+- [OpenLogi](https://github.com/AprilNEA/OpenLogi) - Open-source Logitech mouse configurator for buttons, DPI, and SmartShift. `Windows · macOS · Linux`
+- [OpenTypeless](https://github.com/tover0314-w/opentypeless) - A cross-platform desktop tool for global AI voice input. `Windows · macOS · Linux`
+
+### File, Media & Document Tools
+
+- [flipfile](https://github.com/wcksnrdn/flipfile) - A desktop file converter for images, PDFs, Office documents, and media. `Windows · macOS · Linux`
+- [Lap](https://github.com/julyx10/lap) - Local photo manager with AI search and media support. `Windows · macOS · Linux`
+- [MetaClean](https://github.com/Moresyl/metaclean) - A local tool that removes private metadata from files before sharing. `Windows · macOS · Linux`
+- [Panoply](https://github.com/anzal1/panoply) - An offline file toolkit for PDFs, images, video, audio, OCR, and ID photos. `Windows · macOS · Linux`
+
+### Notes, Tasks & Mail
+
+- [Brink](https://github.com/StepanBlaha/Brink) - A screen-edge notch keeping Notion pages and tasks one hover away. `Windows · macOS`
+- [DayApp](https://github.com/faraz-35/dayapp) - A native today list with auto-journaling that logs every action you take. `Windows · macOS · Linux`
+- [Flectar Mail](https://github.com/flectar/mail) - Offline-first mail, calendar, and contacts client. `Windows · macOS · Linux`
+- [Folyn](https://github.com/linyimin0812/folyn) - A local-first knowledge workspace supporting markdown, whiteboard, ER diagrams, and plugins. `Windows · macOS`
+- [Markview](https://github.com/szdytom/markview) - A fast, native Markdown reader with publication-quality typography that renders math, code and tables without a browser or WebView. `Windows · macOS · Linux`
+- [PinkDown](https://github.com/3xian/PinkDown) - A native split-pane Markdown editor and reader with instant startup. `Windows · macOS`
+- [todofy](https://github.com/salarzeidanlou/todofy) - Task manager with smart lists, recurring tasks, Pomodoro, reminders, and tray support. `Windows · macOS · Linux`
+- [VisiGrid](https://github.com/VisiGrid/VisiGrid) - A fast, keyboard-first, local-only spreadsheet with a shared CLI formula engine. `Windows · macOS · Linux`
+
+### Privacy & Misc
+
+- [404ME](https://github.com/DamienDrash/404me) - A local desktop app and CLI (alpha) that drafts GDPR objection and erasure requests to data brokers and people-search sites, tracks deadlines and prepares reminders and complaints to data protection authorities. `Windows · macOS · Linux`
+- [Beav](https://github.com/Jamailar/Beav) - AI workspace for Xiaohongshu research, asset management, and content creation. `Windows · macOS · Linux`
+- [OpenRage](https://github.com/ragetools/openrage) - An open-source resource editor and modding tool for Rockstar games. `Windows · macOS · Linux`
+- [workbuddy-switch](https://github.com/changexbc/workbuddy-switch) - A desktop app for switching WorkBuddy/CodeBuddy accounts, with credit monitoring and auto check-in. `Windows · macOS · Linux`
 
 ## Communication
 
@@ -147,7 +197,7 @@ Each app's README was checked for real Windows support: a Windows installer (`.e
 
 - [Ashlr MD](https://github.com/ashlrai/ashlr-md) - An AI-native Markdown app for macOS, Windows, and Linux with free on-device AI. `Windows · macOS · Linux`
 - [Backtickle](https://github.com/masud90/backtickle) - A private Markdown editor with side-by-side writing and reading on macOS, Windows, and Linux. `Windows · macOS · Linux`
-- [Knovum](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace - connect what you know, create what's next. `Windows · macOS · Linux`
+- [Knovum](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace — connect what you know, create what's next. `Windows · macOS · Linux`
 - [Koru](https://github.com/koruworks/mono) - A local-first, open-source workspace for notes, docs and files on macOS and Windows. `Windows · macOS · Linux`
 - [Oleafly](https://github.com/Oleafly/Oleafly) - A collaborative LaTeX and Typst editor with AI agents for macOS, Windows, and Linux. `Windows · macOS · Linux`
 - [Quiet](https://github.com/s1dashu/quiet-md) - A native notes app with Markdown, databases, whiteboards, and AI agents. `Windows · macOS · Linux`
