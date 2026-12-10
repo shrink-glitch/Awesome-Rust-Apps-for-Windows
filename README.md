@@ -2,6 +2,8 @@
 
 A curated list of **191 open-source Rust apps that run on Windows**, filtered from [awesome-rust-apps](https://github.com/jaywcjlove/awesome-rust-apps) (snapshot: December 2026).
 
+[![Screenshot of the searchable site](docs/screenshot.png)](https://shrink-glitch.github.io/Awesome-Rust-Apps-for-Windows/)
+
 **Browse it as a searchable site:** https://shrink-glitch.github.io/Awesome-Rust-Apps-for-Windows/
 
 ## How apps were selected
