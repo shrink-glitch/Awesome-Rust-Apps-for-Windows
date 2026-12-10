@@ -8,7 +8,7 @@ A curated list of **191 open-source Rust apps that run on Windows**, filtered fr
 
 ## How apps were selected
 
-Each app's README was checked for real Windows support: a Windows installer (`.exe`/`.msi`), winget/Scoop/Chocolatey packages, Windows release builds, or a stated Windows platform. Apps that are macOS-only, only *planned* for Windows, or that mention Windows only in passing were left out. Apps marked *beta*/*preview* have early-stage Windows builds.
+Filtered from [awesome-rust-apps](https://github.com/jaywcjlove/awesome-rust-apps). Each app's README was checked for real Windows support: a Windows installer (`.exe`/`.msi`), winget/Scoop/Chocolatey packages, Windows release builds, or a stated Windows platform. Apps that are macOS-only, only *planned* for Windows, or that mention Windows only in passing were left out. Apps marked *beta*/*preview* have early-stage Windows builds.
 
 ## Contents
 
