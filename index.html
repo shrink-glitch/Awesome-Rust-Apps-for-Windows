@@ -53,6 +53,9 @@
   .thumb .ph{font:700 34px Georgia,serif;color:var(--teal);opacity:.55}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;transition:border-color .15s,transform .15s}
+  .card{position:relative;cursor:pointer}
+  .card a.name::after{content:"";position:absolute;inset:0;border-radius:12px;z-index:1}
+  .card a.name:focus-visible::after{outline:2px solid var(--rust);outline-offset:2px}
   .card:hover{border-color:var(--rust);transform:translateY(-1px)}
   .card a.name{color:var(--ink);font-weight:700;font-size:16px;text-decoration:none}
   .card a.name:hover{color:var(--rust)}
@@ -110,7 +113,7 @@ function card(a){
   const ico=a.img&&/(icon|logo|brand|app-icon)/i.test(a.img.split('?')[0].split('/').pop());
   const ph=`<span class="ph">${esc((a.name.match(/[A-Za-z0-9\u4e00-\u9fff]/)||['?'])[0].toUpperCase())}</span>`;
   const thumb=`<div class="thumb">${a.img?`<img class="${ico?'ico':''}" loading="lazy" referrerpolicy="no-referrer" alt="${esc(a.name)} screenshot" src="${esc(a.img)}" onerror="this.parentNode.innerHTML=this.parentNode.dataset.ph" >`:ph}</div>`.replace('<div class="thumb">',`<div class="thumb" data-ph='${ph}'>`);
-  return `<article class="card">${thumb}<div><a class="name" href="${a.url}" target="_blank" rel="noopener">${esc(a.name)}</a> ${stars}</div>
+  return `<article class="card">${thumb}<div><a class="name" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a> ${stars}</div>
   <div class="repo">${esc(a.repo||a.url.replace(/^https?:\/\//,''))}</div><p class="desc">${esc(a.desc)}</p><div class="pills">${pills}</div></article>`;
 }
 function render(){
