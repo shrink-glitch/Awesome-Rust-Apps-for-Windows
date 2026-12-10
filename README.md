@@ -47,7 +47,7 @@ Each app's README was checked for real Windows support: a Windows installer (`.e
 
 - [buffTerm](https://github.com/shaguocgl/buff-term) - AI-powered desktop SSH manager for natural-language server management. `Windows · macOS`
 - [con](https://github.com/nowledge-co/con-terminal) - A GPU-accelerated terminal emulator with a terminal-native AI harness. `Windows · macOS · Linux`
-- [Herdr](https://github.com/penso/herdr-gpui) - A native client for viewing terminal sessions, workspaces, and agent activity. `Windows · macOS · Linux`
+- [Herdr](https://github.com/sheprd-labs/sheprd) - A native client for viewing terminal sessions, workspaces, and agent activity. `Windows · macOS · Linux`
 - [Oryxis](https://github.com/wilsonglasser/oryxis) - A modern SSH client and terminal with an encrypted vault, SFTP, and port forwarding. `Windows · macOS · Linux`
 - [Pebrel](https://github.com/Kuddev/pebrel) - A GPU-accelerated terminal with SSH workspaces and first-class AI CLI workflows. `Windows · macOS · Linux`
 - [RSSH](https://github.com/rssh-org/rssh) - A cross-platform SSH workspace with SFTP, containers, Kubernetes, and AI-assisted operations. `Windows · macOS · Linux`
@@ -107,7 +107,7 @@ Each app's README was checked for real Windows support: a Windows installer (`.e
 
 - [OpenIDEA](https://github.com/l0ng-ai/openidea) - An IntelliJ-style IDE for editing and managing code projects. `Windows · macOS · Linux`
 - [SideX](https://github.com/Sidenai/sidex) - A lightweight, cross-platform VS Code alternative. `Windows · macOS · Linux`
-- [Wu](https://github.com/farshed/wu) - A fast, lightweight native code editor focused on core editing. `Windows · macOS · Linux`
+- [Wu](https://github.com/dstrml/wu) - A fast, lightweight native code editor focused on core editing. `Windows · macOS · Linux`
 
 ### Browsers & Link Routing
 
@@ -119,10 +119,10 @@ Each app's README was checked for real Windows support: a Windows installer (`.e
 ### Launchers, Docks & Clipboard
 
 - [Dashledge](https://github.com/dgruhin-hrizn/dashledge) - Touch dashboard with live widgets for the CORSAIR XENEON EDGE screen. `Windows · macOS · Linux`
-- [EcoPaste](https://github.com/EcoPasteHub/EcoPaste#ecopaste) - A local-first clipboard manager for macOS and Windows. `Windows · macOS`
+- [EcoPaste](https://github.com/ayangweb/EcoPaste) - A local-first clipboard manager for macOS and Windows. `Windows · macOS`
 - [Kopi](https://github.com/code-devanshu/kopi) - An open-source clipboard manager for syncing copied content across computers. `Windows · macOS`
 - [Look](https://github.com/kunkka19xx/look) - Keyboard-first desktop launcher with offline search. `Windows · macOS · Linux`
-- [RustCast](https://github.com/unsecretised/rustcast) - Fast launcher for apps, tools, and workflows. `Windows · macOS`
+- [RustCast](https://github.com/MystikoLab/rustcast) - Fast launcher for apps, tools, and workflows. `Windows · macOS`
 - [smabar](https://github.com/PleasePrompto/smabar) - A screen-edge app dock for apps, files, and websites, extendable with plugins. `Windows · macOS · Linux`
 
 ### Input, Remote & Device Control
@@ -228,7 +228,7 @@ Each app's README was checked for real Windows support: a Windows installer (`.e
 
 ## Input Methods
 
-- [微明 Glimmer](https://github.com/rambocode/glimmer) - A cross-platform input method. `Windows · macOS · Linux`
+- [微明 Glimmer](https://github.com/OpenFabrica/glimmer) - A cross-platform input method. `Windows · macOS · Linux`
 - [青简 Qingjian](https://github.com/qingjian-team/qingjian) - Cross-platform pinyin input method with inline translations for language learning. `Windows`
 
 ## Graphics & Design
@@ -309,7 +309,7 @@ Each app's README was checked for real Windows support: a Windows installer (`.e
 - [Vagus](https://github.com/versot/Vagus) - A local-first workspace for managing AI coding agents, projects, conversations, and code changes. `Windows · macOS · Linux`
 - [Wake](https://github.com/iAmCorey/Wake) - A native macOS app for organizing and searching coding agent sessions. `Windows · macOS · Linux` _(Windows beta)_
 - [Waku](https://github.com/egoist/waku) - A high-performance native desktop client for managing multiple AI coding agent CLIs. `Windows · macOS · Linux`
-- [Wenlan](https://github.com/7xuanlu/wenlan) - An open-source, local-first, traceable AI knowledge base for coding agents. `Windows · macOS · Linux`
+- [Wenlan](https://github.com/wenlan-app/wenlan) - An open-source, local-first, traceable AI knowledge base for coding agents. `Windows · macOS · Linux`
 - [Zeron](https://github.com/zeronsh/zeron) - A local control plane for managing coding agents, with optional multi-device sync. `Windows · macOS · Linux`
 
 ## Contributing
