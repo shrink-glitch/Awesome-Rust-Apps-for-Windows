@@ -26,6 +26,7 @@
       --rust:#e2703a; --rust-soft:#3a2418; --teal:#7fb3b8; --teal-soft:#1f3436; }
   }
   *{box-sizing:border-box}
+  [hidden]{display:none!important}
   body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif}
   header{padding:56px 24px 28px;max-width:1180px;margin:0 auto}
   .kicker{color:var(--rust);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
@@ -155,7 +156,7 @@ function render(){
 }
 const subBox=document.getElementById('subs');
 function buildSubs(){
-  const show=cat==='Tools & Utilities';subBox.hidden=!show;if(!show){sub='';return}
+  const show=cat==='Tools & Utilities';subBox.hidden=!show;if(!show){sub='';subBox.innerHTML='';return}
   const n=APPS.filter(a=>a.cat===cat);
   subBox.innerHTML=`<button class="chip ${sub?'':'on'}" data-sub="">All types <span>${n.length}</span></button>`+SUBS.map(s=>`<button class="chip ${sub===s?'on':''}" data-sub="${esc(s)}">${esc(s)} <span>${n.filter(a=>a.sub===s).length}</span></button>`).join('');
   subBox.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{sub=b.dataset.sub;buildSubs();render();});
