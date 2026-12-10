@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shrink-glitch.github.io/Awesome-Rust-Apps-for-Windows/sitemap.xml

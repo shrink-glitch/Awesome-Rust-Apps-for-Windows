@@ -312,6 +312,10 @@ Each app's README was checked for real Windows support: a Windows installer (`.e
 - [Wenlan](https://github.com/7xuanlu/wenlan) - An open-source, local-first, traceable AI knowledge base for coding agents. `Windows · macOS · Linux`
 - [Zeron](https://github.com/zeronsh/zeron) - A local control plane for managing coding agents, with optional multi-device sync. `Windows · macOS · Linux`
 
+## Contributing
+
+Know a Rust app that runs on Windows and is missing? [Suggest an app](https://github.com/shrink-glitch/Awesome-Rust-Apps-for-Windows/issues/new?template=suggest-app.yml) or read [CONTRIBUTING.md](CONTRIBUTING.md). If this list helped you, a star helps others find it.
+
 ## Credits & licence
 
 Source list: [jaywcjlove/awesome-rust-apps](https://github.com/jaywcjlove/awesome-rust-apps) (CC0 1.0). This derived list is also released under CC0 1.0.

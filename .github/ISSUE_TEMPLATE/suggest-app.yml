@@ -1,0 +1,33 @@
+name: Suggest an app
+description: Suggest a Rust app that runs on Windows
+title: "Add: <app name>"
+labels: ["suggestion"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do?
+      description: One or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: windows
+    attributes:
+      label: Windows support
+      description: Link to the Windows installer, package or release that proves it runs on Windows.
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: Is it open source?
+      options: ["Yes", "Not sure"]
+    validations:
+      required: true
