@@ -29,7 +29,7 @@
   "note": "Windows support experimental",
   "sub": "Input, Remote & Device Control",
   "img": "https://raw.githubusercontent.com/Zfinix/another/main/src-tauri/icons/icon.png",
-  "stars": 921
+  "stars": 922
  },
  {
   "name": "Clickless",
@@ -424,7 +424,7 @@
   "note": "",
   "sub": "Network & Proxy",
   "img": "https://raw.githubusercontent.com/clash-verge-rev/clash-verge-rev/dev/docs/preview_light.png",
-  "stars": 163458
+  "stars": 163469
  },
  {
   "name": "Crossbow",
@@ -471,7 +471,7 @@
   "note": "",
   "sub": "Download Managers",
   "img": "https://raw.githubusercontent.com/FortoGraphy/prism-download-manager/main/assets/brand/png/app-icon-256.png",
-  "stars": 4026
+  "stars": 4033
  },
  {
   "name": "OpenTypeless",
@@ -694,7 +694,7 @@
   "note": "",
   "sub": "Code Editors & IDEs",
   "img": "https://raw.githubusercontent.com/l0ng-ai/openidea/main/.github/assets/hualong.png",
-  "stars": 13810
+  "stars": 13822
  },
  {
   "name": "OpenLogi",
@@ -710,7 +710,7 @@
   "note": "",
   "sub": "Input, Remote & Device Control",
   "img": "https://assets.openlogi.org/screenshots/macos/light/cards/keys.png",
-  "stars": 26729
+  "stars": 26734
  },
  {
   "name": "OpenRage",
@@ -774,7 +774,7 @@
   "note": "",
   "sub": "Terminals & SSH",
   "img": "https://raw.githubusercontent.com/since2006/shell-rs/main/docs/screenshots/en/main-light.png",
-  "stars": 930
+  "stars": 931
  },
  {
   "name": "SSHFire",
@@ -886,7 +886,7 @@
   "note": "",
   "sub": "Network & Proxy",
   "img": "https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/resources/repository/header_repository.png",
-  "stars": 43783
+  "stars": 43782
  },
  {
   "name": "Flectar Mail",
@@ -902,7 +902,7 @@
   "note": "",
   "sub": "Notes, Tasks & Mail",
   "img": "https://raw.githubusercontent.com/flectar/mail/main/resources/app-icon/flectar-mail-masked.png",
-  "stars": 3779
+  "stars": 3783
  },
  {
   "name": "buffTerm",
@@ -965,7 +965,7 @@
   "note": "",
   "sub": "System Monitors & Disk Tools",
   "img": "https://assets.mangodisk.app/images/screenshots/en/light-01-deep-cleanup.jpg?ver=2.1.1",
-  "stars": 6825
+  "stars": 6829
  },
  {
   "name": "Panoply",
@@ -981,7 +981,7 @@
   "note": "",
   "sub": "File, Media & Document Tools",
   "img": "https://raw.githubusercontent.com/anzal1/panoply/main/docs/assets/screens/app-home-light.png",
-  "stars": 31
+  "stars": 32
  },
  {
   "name": "Pebrel",
@@ -1136,7 +1136,7 @@
   "note": "",
   "sub": "Privacy & Misc",
   "img": "https://raw.githubusercontent.com/changexbc/workbuddy-switch/main/docs/images/agent-companion-demo-rail.png",
-  "stars": 2132
+  "stars": 2133
  },
  {
   "name": "smabar",
@@ -1394,7 +1394,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/chobitsX/githalo/main/docs/screenshots/en-worktree-sync.png",
-  "stars": 178
+  "stars": 179
  },
  {
   "name": "IDE TEA",
@@ -1439,7 +1439,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/libracoder/kiri/main/docs/images/kiri-window.png",
-  "stars": 17156
+  "stars": 17161
  },
  {
   "name": "TernaryCode",
@@ -1619,7 +1619,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/s1dashu/quiet-md/main/docs/images/readme-home.webp",
-  "stars": 3691
+  "stars": 3693
  },
  {
   "name": "Rewrite",
@@ -1649,7 +1649,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/CatVinci-Studio/Textus/main/docs/images/readme/en/hero.webp",
-  "stars": 905
+  "stars": 907
  },
  {
   "name": "Tingo 听过",
@@ -1911,7 +1911,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-demo.jpg",
-  "stars": 83899
+  "stars": 83900
  },
  {
   "name": "Photon",
@@ -1955,7 +1955,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/mg-chao/snow-shot/main/docs/images/readme/snow-shot-poster-en.svg",
-  "stars": 8500
+  "stars": 8503
  },
  {
   "name": "AudioScript 声稿",
@@ -2028,7 +2028,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/SimoHypers/limusic/master/website/src/assets/screen-playlist.webp",
-  "stars": 2440
+  "stars": 2441
  },
  {
   "name": "NexQ",
@@ -2072,7 +2072,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 100208
+  "stars": 100209
  },
  {
   "name": "OpenScreen",
@@ -2206,7 +2206,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/debpalash/VoiceStudio/main/docs/media/electron/voice-cloning.webp",
-  "stars": 125251
+  "stars": 125265
  },
  {
   "name": "Digisensus Recorder",
@@ -2249,7 +2249,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/sunerpy/voltip/main/docs/site/public/screens/home-en-light.webp",
-  "stars": 154
+  "stars": 155
  },
  {
   "name": "TypeAloud",
@@ -2597,7 +2597,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/tinyhumansai/openhuman/main/docs/demo.gif",
-  "stars": 43102
+  "stars": 43103
  },
  {
   "name": "PI-Desktop",
@@ -2716,7 +2716,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/getagentseal/codeburn/main/assets/readme/all-surfaces.png",
-  "stars": 12064
+  "stars": 12065
  },
  {
   "name": "Buzz",
@@ -2731,7 +2731,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/block/buzz/main/docs/assets/screenshots/channel-thread.png",
-  "stars": 38029
+  "stars": 38030
  },
  {
   "name": "Garden Desk",
@@ -2802,7 +2802,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 160202
+  "stars": 160211
  },
  {
   "name": "AI Agent Launcher",
@@ -2921,7 +2921,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 96624
+  "stars": 96623
  },
  {
   "name": "Alacritty",
@@ -2936,7 +2936,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 66569,
+  "stars": 66568,
   "img": "https://raw.githubusercontent.com/alacritty/alacritty/master/extra/logo/compat/alacritty-term%2Bscanlines.png"
  },
  {
@@ -2952,7 +2952,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 29885,
+  "stars": 29884,
   "img": "https://raw.githubusercontent.com/wezterm/wezterm/main/docs/screenshots/two.png"
  },
  {
@@ -2968,7 +2968,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 44031
+  "stars": 44029
  },
  {
   "name": "bottom",
@@ -3031,7 +3031,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 47363,
+  "stars": 47362,
   "img": "https://raw.githubusercontent.com/helix-editor/helix/master/screenshot.png"
  },
  {
@@ -3047,7 +3047,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 7814,
+  "stars": 7815,
   "img": "https://rioterm.com/assets/posts/0.2.0/demo-rio.png"
  },
  {
@@ -3186,7 +3186,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 14904,
+  "stars": 14903,
   "img": "https://raw.githubusercontent.com/espanso/espanso/dev/images/espanso-light.png#gh-light-mode-only"
  },
  {
@@ -3202,7 +3202,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 7857
+  "stars": 7856
  },
  {
   "name": "Typst",
@@ -3247,7 +3247,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 32838,
+  "stars": 32839,
   "img": "https://dl.dbxio.com/assets/readme-hero-20260925.png"
  },
  {
@@ -3276,7 +3276,7 @@
    "Windows"
   ],
   "note": "",
-  "stars": 11075,
+  "stars": 11103,
   "img": "https://raw.githubusercontent.com/Ray-lea/Argus/main/resources/logo.svg"
  },
  {
@@ -3292,7 +3292,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 36676,
+  "stars": 36675,
   "img": "https://raw.githubusercontent.com/zellij-org/zellij/main/assets/logo.png"
  },
  {
@@ -3307,7 +3307,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 46565,
+  "stars": 46566,
   "img": "https://github.com/user-attachments/assets/f3f87889-c133-433b-b250-236218150d3f"
  },
  {
@@ -3321,7 +3321,7 @@
    "Windows"
   ],
   "note": "",
-  "stars": 7075,
+  "stars": 7088,
   "img": "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/hero.webp"
  },
  {
@@ -3368,7 +3368,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 15331,
+  "stars": 15330,
   "img": "https://raw.githubusercontent.com/neovide/neovide/main/website/docs/assets/BasicScreenCap.png"
  },
  {
@@ -3447,7 +3447,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 41117,
+  "stars": 41118,
   "img": "https://github.com/user-attachments/assets/0c5cb177-561c-4637-bef6-cf584939c829"
  },
  {
@@ -3648,7 +3648,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 2185,
+  "stars": 2184,
   "img": "https://raw.githubusercontent.com/AnalyseDeCircuit/oxideterm/main/docs/screenshots/welcome.png"
  },
  {
@@ -3725,7 +3725,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 25148,
+  "stars": 25147,
   "img": "https://i0.hdslb.com/bfs/openplatform/65129576aa3062f840d0640c060298c1d52b9be2.png"
  },
  {
@@ -3739,7 +3739,7 @@
    "Windows"
   ],
   "note": "",
-  "stars": 18891,
+  "stars": 18892,
   "img": "https://raw.githubusercontent.com/eythaann/Seelen-UI/master/documentation/images/preview.png"
  },
  {
@@ -3769,7 +3769,7 @@
    "macOS"
   ],
   "note": "",
-  "stars": 5416,
+  "stars": 5418,
   "img": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png"
  },
  {
@@ -3785,7 +3785,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 9847,
+  "stars": 9848,
   "img": "https://raw.githubusercontent.com/jely2002/youtube-dl-gui/v2.0.0/renderer/img/icon.png"
  },
  {
@@ -3905,7 +3905,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 4087,
+  "stars": 4089,
   "img": "https://raw.githubusercontent.com/grapedjuice/ytm-rs/main/assets/icon/icon.png"
  },
  {
@@ -4072,8 +4072,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 6658,
-  "img": "https://asciinema.org/a/kDnXUOeqBxZVMoWuFNqzfpeey.svg"
+  "stars": 6658
  },
  {
   "name": "Rscoop",
