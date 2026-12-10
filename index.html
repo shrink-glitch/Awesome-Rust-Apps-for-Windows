@@ -32,8 +32,10 @@
   h1{font:700 clamp(30px,4.6vw,48px)/1.1 Georgia,"Times New Roman",serif;margin:10px 0 12px;letter-spacing:-.01em}
   .lede{color:var(--muted);max-width:760px;margin:0}
   .lede a{color:var(--teal)}
-  .controls{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
-  .controls-in{max-width:1180px;margin:0 auto;padding:14px 24px;display:flex;flex-direction:column;gap:10px}
+  .searchbar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+  .searchbar-in{max-width:1180px;margin:0 auto;padding:10px 24px}
+  .controls{background:var(--paper);border-bottom:1px solid var(--line)}
+  .controls-in{max-width:1180px;margin:0 auto;padding:12px 24px;display:flex;flex-direction:column;gap:10px}
   .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
   input[type=search]{flex:1;min-width:220px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:15px}
   input[type=search]:focus{outline:2px solid var(--rust);outline-offset:1px}
@@ -71,6 +73,21 @@
   .empty{color:var(--muted);padding:40px 0;text-align:center}
   footer{max-width:1180px;margin:0 auto;padding:24px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
   footer a{color:var(--teal)}
+  @media (max-width:700px){
+    header{padding:28px 16px 18px}
+    .lede{font-size:14px}
+    .searchbar-in{padding:8px 16px}
+    .row{flex-wrap:nowrap;gap:8px}
+    input[type=search]{min-width:0;font-size:16px;padding:10px 12px}
+    select{flex:0 0 36%;max-width:150px;min-width:0;font-size:13px;padding:10px 8px;text-overflow:ellipsis}
+    .controls-in{padding:10px 16px}
+    .chips{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -16px;padding:0 16px 2px}
+    .chips::-webkit-scrollbar{display:none}
+    .chip{flex:0 0 auto;white-space:nowrap}
+    main{padding:12px 16px 48px}
+    h2{font-size:20px;margin:22px 0 10px}
+    .grid{grid-template-columns:1fr}
+  }
 </style>
 </head>
 <body>
@@ -82,8 +99,7 @@
     installer, package or release. Built on a Windows filter of
     <a href="https://github.com/jaywcjlove/awesome-rust-apps">awesome-rust-apps</a>, plus many popular apps that list was missing.</p>
 </header>
-<div class="controls"><div class="controls-in">
-  <div class="row">
+<div class="searchbar"><div class="searchbar-in"><div class="row">
     <input type="search" id="q" placeholder="Search apps, e.g. clipboard, terminal, dictation…" aria-label="Search">
     <select id="plat" aria-label="Platform filter">
       <option value="">Any other platform</option>
@@ -91,8 +107,9 @@
       <option value="Linux">Also on Linux</option>
       <option value="all3">Windows + macOS + Linux</option>
     </select>
-    <span class="count" id="count"></span>
-  </div>
+  </div></div></div>
+<div class="controls"><div class="controls-in">
+  <span class="count" id="count"></span>
   <div class="chips"><button class="chip on" data-cat="">All <span>280</span></button><button class="chip" data-cat="Tools &amp; Utilities">Tools &amp; Utilities <span>137</span></button><button class="chip" data-cat="Communication">Communication <span>3</span></button><button class="chip" data-cat="Cloud Storage">Cloud Storage <span>3</span></button><button class="chip" data-cat="Database">Database <span>7</span></button><button class="chip" data-cat="Development">Development <span>20</span></button><button class="chip" data-cat="Finance">Finance <span>3</span></button><button class="chip" data-cat="Notes &amp; Writing">Notes &amp; Writing <span>13</span></button><button class="chip" data-cat="Office">Office <span>1</span></button><button class="chip" data-cat="Productivity">Productivity <span>6</span></button><button class="chip" data-cat="Reading &amp; Research">Reading &amp; Research <span>3</span></button><button class="chip" data-cat="Input Methods">Input Methods <span>3</span></button><button class="chip" data-cat="Graphics &amp; Design">Graphics &amp; Design <span>9</span></button><button class="chip" data-cat="Video &amp; Audio">Video &amp; Audio <span>26</span></button><button class="chip" data-cat="AI &amp; Machine Learning">AI &amp; Machine Learning <span>46</span></button></div>
   <div class="chips" id="subs" hidden></div>
 </div></div>
@@ -106,6 +123,7 @@ const APPS=[{"name": "404ME", "url": "https://github.com/DamienDrash/404me", "re
 const SUBS=["Terminals & SSH", "Network & Proxy", "API & Traffic Debugging", "System Monitors & Disk Tools", "Download Managers", "Git, DevOps & Code Search", "Code Editors & IDEs", "Browsers & Link Routing", "Launchers, Docks & Clipboard", "Input, Remote & Device Control", "File, Media & Document Tools", "Notes, Tasks & Mail", "Privacy & Misc"];
 const ORDER=["Tools & Utilities", "Communication", "Cloud Storage", "Database", "Development", "Finance", "Notes & Writing", "Office", "Productivity", "Reading & Research", "Input Methods", "Graphics & Design", "Video & Audio", "AI & Machine Learning"];
 let cat="",sub="";
+if(window.matchMedia('(max-width:700px)').matches)document.getElementById('q').placeholder='Search apps…';
 document.getElementById('total').textContent=APPS.length;
 document.querySelectorAll('.chips:not(#subs) .chip').forEach(b=>{const c=b.dataset.cat,n=c?APPS.filter(a=>a.cat===c).length:APPS.length;b.querySelector('span').textContent=n;});
 const q=document.getElementById('q'),plat=document.getElementById('plat'),main=document.getElementById('main'),count=document.getElementById('count');
