@@ -2892,5 +2892,578 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/joexk1/JoeBro-Desktop/main/assets/readme/hero.png",
   "stars": 3
+ },
+ {
+  "name": "RustDesk",
+  "url": "https://github.com/rustdesk/rustdesk",
+  "repo": "rustdesk/rustdesk",
+  "desc": "An open-source remote desktop application that works as an alternative to TeamViewer and AnyDesk, with self-hosting support.",
+  "cat": "Tools & Utilities",
+  "sub": "Input, Remote & Device Control",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 134311,
+  "img": "https://github.com/rustdesk/rustdesk/assets/28412477/9baa91e9-3362-4d06-aa1a-7518edcbd7ea"
+ },
+ {
+  "name": "Zed",
+  "url": "https://github.com/zed-industries/zed",
+  "repo": "zed-industries/zed",
+  "desc": "A high-performance multiplayer code editor built in Rust on the GPUI framework.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 96624
+ },
+ {
+  "name": "Alacritty",
+  "url": "https://github.com/alacritty/alacritty",
+  "repo": "alacritty/alacritty",
+  "desc": "A GPU-accelerated terminal emulator focused on simplicity and performance.",
+  "cat": "Tools & Utilities",
+  "sub": "Terminals & SSH",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 66569,
+  "img": "https://raw.githubusercontent.com/alacritty/alacritty/master/extra/logo/compat/alacritty-term%2Bscanlines.png"
+ },
+ {
+  "name": "WezTerm",
+  "url": "https://github.com/wezterm/wezterm",
+  "repo": "wezterm/wezterm",
+  "desc": "A GPU-accelerated terminal emulator and multiplexer configured with Lua.",
+  "cat": "Tools & Utilities",
+  "sub": "Terminals & SSH",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 29885,
+  "img": "https://raw.githubusercontent.com/wezterm/wezterm/main/docs/screenshots/two.png"
+ },
+ {
+  "name": "Yazi",
+  "url": "https://github.com/sxyazi/yazi",
+  "repo": "sxyazi/yazi",
+  "desc": "A terminal file manager based on async I/O with image preview and plugin support.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 44031
+ },
+ {
+  "name": "bottom",
+  "url": "https://github.com/ClementTsang/bottom",
+  "repo": "ClementTsang/bottom",
+  "desc": "A terminal-based process and system resource monitor with graphs.",
+  "cat": "Tools & Utilities",
+  "sub": "System Monitors & Disk Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 14527,
+  "img": "https://raw.githubusercontent.com/ClementTsang/bottom/main/demos/demo.gif"
+ },
+ {
+  "name": "bat",
+  "url": "https://github.com/sharkdp/bat",
+  "repo": "sharkdp/bat",
+  "desc": "A cat clone with syntax highlighting and git integration.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 61911,
+  "img": "https://imgur.com/rGsdnDe.png"
+ },
+ {
+  "name": "fd",
+  "url": "https://github.com/sharkdp/fd",
+  "repo": "sharkdp/fd",
+  "desc": "A fast and user-friendly alternative to the find command.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 45488,
+  "img": "https://raw.githubusercontent.com/sharkdp/fd/master/doc/screencast.svg"
+ },
+ {
+  "name": "Helix",
+  "url": "https://github.com/helix-editor/helix",
+  "repo": "helix-editor/helix",
+  "desc": "A modal text editor written in Rust, inspired by Kakoune and Neovim, with built-in LSP and tree-sitter support.",
+  "cat": "Tools & Utilities",
+  "sub": "Code Editors & IDEs",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 47363,
+  "img": "https://raw.githubusercontent.com/helix-editor/helix/master/screenshot.png"
+ },
+ {
+  "name": "Rio",
+  "url": "https://github.com/raphamorim/rio",
+  "repo": "raphamorim/rio",
+  "desc": "A GPU-accelerated terminal emulator built on WebGPU.",
+  "cat": "Tools & Utilities",
+  "sub": "Terminals & SSH",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 7814,
+  "img": "https://rioterm.com/assets/posts/0.2.0/demo-rio.png"
+ },
+ {
+  "name": "Czkawka / Krokiet",
+  "url": "https://github.com/qarmin/czkawka",
+  "repo": "qarmin/czkawka",
+  "desc": "A tool that finds duplicate files, empty folders, similar images and other redundant files, with GUI and CLI front ends.",
+  "cat": "Tools & Utilities",
+  "sub": "System Monitors & Disk Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 35971,
+  "img": "https://github.com/user-attachments/assets/f5e4b290-d001-4cf4-9f52-dab65a30e441"
+ },
+ {
+  "name": "Pake",
+  "url": "https://github.com/tw93/Pake",
+  "repo": "tw93/Pake",
+  "desc": "A command-line tool that packages any web page into a lightweight desktop app using Tauri.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 64361,
+  "img": "https://raw.githubusercontent.com/tw93/Pake/52b662606332cbbe53760d4e5a5cec2f87769190/assets/logo.png"
+ },
+ {
+  "name": "Atuin",
+  "url": "https://github.com/atuinsh/atuin",
+  "repo": "atuinsh/atuin",
+  "desc": "A shell history replacement that stores history in a searchable database with optional encrypted sync.",
+  "cat": "Tools & Utilities",
+  "sub": "Terminals & SSH",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 32983,
+  "img": "https://github.com/atuinsh/atuin/assets/53315310/08bc86d4-a781-4aaa-8d7e-478ae6bcd129"
+ },
+ {
+  "name": "Nushell",
+  "url": "https://github.com/nushell/nushell",
+  "repo": "nushell/nushell",
+  "desc": "A shell that treats command output as structured data such as tables and records.",
+  "cat": "Tools & Utilities",
+  "sub": "Terminals & SSH",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 41374,
+  "img": "https://contributors-img.web.app/image?repo=nushell/nushell&max=750&columns=20"
+ },
+ {
+  "name": "ripgrep",
+  "url": "https://github.com/BurntSushi/ripgrep",
+  "repo": "BurntSushi/ripgrep",
+  "desc": "A line-oriented recursive search tool that applies regex patterns while respecting gitignore rules.",
+  "cat": "Tools & Utilities",
+  "sub": "Git, DevOps & Code Search",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 71029,
+  "img": "https://burntsushi.net/stuff/ripgrep1.png"
+ },
+ {
+  "name": "gitui",
+  "url": "https://github.com/gitui-org/gitui",
+  "repo": "gitui-org/gitui",
+  "desc": "A terminal UI for Git with staging, commits, branches, and diff viewing.",
+  "cat": "Tools & Utilities",
+  "sub": "Git, DevOps & Code Search",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 22712,
+  "img": "https://raw.githubusercontent.com/gitui-org/gitui/master/assets/logo.png"
+ },
+ {
+  "name": "Halloy",
+  "url": "https://github.com/squidowl/halloy",
+  "repo": "squidowl/halloy",
+  "desc": "An IRC client application written in Rust with an iced-based GUI.",
+  "cat": "Communication",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 4675,
+  "img": "https://raw.githubusercontent.com/squidowl/halloy/main/assets/banner.png"
+ },
+ {
+  "name": "GlazeWM",
+  "url": "https://github.com/glzr-io/glazewm",
+  "repo": "glzr-io/glazewm",
+  "desc": "A tiling window manager for Windows inspired by i3, configured with YAML.",
+  "cat": "Tools & Utilities",
+  "sub": "Launchers, Docks & Clipboard",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "stars": 13101,
+  "img": "https://raw.githubusercontent.com/glzr-io/glazewm/main/resources/assets/cheatsheet.png"
+ },
+ {
+  "name": "Espanso",
+  "url": "https://github.com/espanso/espanso",
+  "repo": "espanso/espanso",
+  "desc": "A cross-platform text expander that replaces typed triggers with configured snippets.",
+  "cat": "Input Methods",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 14904,
+  "img": "https://raw.githubusercontent.com/espanso/espanso/dev/images/espanso-light.png#gh-light-mode-only"
+ },
+ {
+  "name": "Mullvad VPN",
+  "url": "https://github.com/mullvad/mullvadvpn-app",
+  "repo": "mullvad/mullvadvpn-app",
+  "desc": "The VPN client app for the Mullvad VPN service, with a daemon and CLI written in Rust.",
+  "cat": "Tools & Utilities",
+  "sub": "Network & Proxy",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 7857
+ },
+ {
+  "name": "Typst",
+  "url": "https://github.com/typst/typst",
+  "repo": "typst/typst",
+  "desc": "A markup-based typesetting system and command-line compiler, intended as an alternative to LaTeX.",
+  "cat": "Notes & Writing",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 57890,
+  "img": "https://user-images.githubusercontent.com/17899797/226108480-722b770e-6313-40d7-84f2-26bebb55a281.png"
+ },
+ {
+  "name": "Edit",
+  "url": "https://github.com/microsoft/edit",
+  "repo": "microsoft/edit",
+  "desc": "A simple terminal text editor from Microsoft.",
+  "cat": "Tools & Utilities",
+  "sub": "Code Editors & IDEs",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 14850,
+  "img": "https://raw.githubusercontent.com/microsoft/edit/main/assets/edit_hero_image.png"
+ },
+ {
+  "name": "DBX",
+  "url": "https://github.com/t8y2/dbx",
+  "repo": "t8y2/dbx",
+  "desc": "A lightweight desktop database client for MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server and other databases, with a built-in AI assistant and MCP server.",
+  "cat": "Database",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 32838,
+  "img": "https://dl.dbxio.com/assets/readme-hero-20260925.png"
+ },
+ {
+  "name": "Meetily",
+  "url": "https://github.com/Zackriya-Solutions/meetily",
+  "repo": "Zackriya-Solutions/meetily",
+  "desc": "A meeting note taker that records and transcribes meetings on-device with Whisper or Parakeet and supports speaker diarization, without a meeting bot.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 33401,
+  "img": "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/docs/home.png"
+ },
+ {
+  "name": "Argus",
+  "url": "https://github.com/Ray-lea/Argus",
+  "repo": "Ray-lea/Argus",
+  "desc": "A task manager for Windows built with Rust and GPUI.",
+  "cat": "Tools & Utilities",
+  "sub": "System Monitors & Disk Tools",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "stars": 11075,
+  "img": "https://raw.githubusercontent.com/Ray-lea/Argus/main/resources/logo.svg"
+ },
+ {
+  "name": "Zellij",
+  "url": "https://github.com/zellij-org/zellij",
+  "repo": "zellij-org/zellij",
+  "desc": "A terminal workspace and multiplexer with layouts, panes, tabs and a plugin system.",
+  "cat": "Tools & Utilities",
+  "sub": "Terminals & SSH",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 36676,
+  "img": "https://raw.githubusercontent.com/zellij-org/zellij/main/assets/logo.png"
+ },
+ {
+  "name": "Jan",
+  "url": "https://github.com/janhq/jan",
+  "repo": "janhq/jan",
+  "desc": "A desktop app for running large language models locally and offline, with a chat interface.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 46565,
+  "img": "https://github.com/user-attachments/assets/f3f87889-c133-433b-b250-236218150d3f"
+ },
+ {
+  "name": "Arke",
+  "url": "https://github.com/Koimsurai/Arke",
+  "repo": "Koimsurai/Arke",
+  "desc": "A file explorer for Windows built with Rust and GPUI.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "stars": 7075,
+  "img": "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/hero.webp"
+ },
+ {
+  "name": "eza",
+  "url": "https://github.com/eza-community/eza",
+  "repo": "eza-community/eza",
+  "desc": "A modern replacement for the ls command with colours, icons and git status integration.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 24389,
+  "img": "https://raw.githubusercontent.com/eza-community/eza/main/docs/images/screenshots.png"
+ },
+ {
+  "name": "Spacedrive",
+  "url": "https://github.com/spacedriveapp/spacedrive",
+  "repo": "spacedriveapp/spacedrive",
+  "desc": "A file explorer built on a virtual distributed filesystem that indexes and manages files across devices and locations.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 39746,
+  "img": "https://raw.githubusercontent.com/spacedriveapp/spacedrive/main/.github/logo.png"
+ },
+ {
+  "name": "Neovide",
+  "url": "https://github.com/neovide/neovide",
+  "repo": "neovide/neovide",
+  "desc": "A GPU-accelerated graphical front end for Neovim with animations and smooth cursor effects.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 15331,
+  "img": "https://raw.githubusercontent.com/neovide/neovide/main/website/docs/assets/BasicScreenCap.png"
+ },
+ {
+  "name": "uv",
+  "url": "https://github.com/astral-sh/uv",
+  "repo": "astral-sh/uv",
+  "desc": "A fast Python package and project manager that replaces pip, virtualenv and related tools.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 93150,
+  "img": "https://github.com/astral-sh/uv/assets/1309177/629e59c0-9c6e-4013-9ad4-adb2bcf5080d"
+ },
+ {
+  "name": "Jujutsu (jj)",
+  "url": "https://github.com/jj-vcs/jj",
+  "repo": "jj-vcs/jj",
+  "desc": "A Git-compatible version control system with a working-copy-as-commit model and automatic rebasing.",
+  "cat": "Tools & Utilities",
+  "sub": "Git, DevOps & Code Search",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 32841,
+  "img": "https://raw.githubusercontent.com/jj-vcs/jj/main/demos/git_compat.png"
+ },
+ {
+  "name": "Ruffle",
+  "url": "https://github.com/ruffle-rs/ruffle",
+  "repo": "ruffle-rs/ruffle",
+  "desc": "An Adobe Flash Player emulator with a desktop application and browser extension.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 19069,
+  "img": "https://ruffle.rs/logo.svg"
+ },
+ {
+  "name": "Starship",
+  "url": "https://github.com/starship/starship",
+  "repo": "starship/starship",
+  "desc": "A customizable cross-shell prompt that shows contextual information about the current directory and tools.",
+  "cat": "Tools & Utilities",
+  "sub": "Terminals & SSH",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 61274,
+  "img": "https://raw.githubusercontent.com/starship/starship/main/media/logo.png"
+ },
+ {
+  "name": "zoxide",
+  "url": "https://github.com/ajeetdsouza/zoxide",
+  "repo": "ajeetdsouza/zoxide",
+  "desc": "A directory-jumping command that learns frequently used paths, as a replacement for cd.",
+  "cat": "Tools & Utilities",
+  "sub": "Terminals & SSH",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 41117,
+  "img": "https://github.com/user-attachments/assets/0c5cb177-561c-4637-bef6-cf584939c829"
+ },
+ {
+  "name": "delta",
+  "url": "https://github.com/dandavison/delta",
+  "repo": "dandavison/delta",
+  "desc": "A syntax-highlighting pager for git, diff and grep output with side-by-side views.",
+  "cat": "Tools & Utilities",
+  "sub": "Git, DevOps & Code Search",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 33164,
+  "img": "https://user-images.githubusercontent.com/52205/147996902-9829bd3f-cd33-466e-833e-49a6f3ebd623.png"
  }
 ]
