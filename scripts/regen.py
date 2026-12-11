@@ -2,8 +2,8 @@
 Run from the repo root.  `python regen.py --check` only reports whether README would change."""
 import json,re,sys,collections
 d=json.load(open('apps.json',encoding='utf-8'))
-ORDER=["Tools & Utilities","Communication","Cloud Storage","Database","Development","Finance","Notes & Writing","Office","Productivity","Reading & Research","Input Methods","Graphics & Design","Video & Audio","AI & Machine Learning"]
-SUBS=["Terminals & SSH","Network & Proxy","API & Traffic Debugging","System Monitors & Disk Tools","Download Managers","Git, DevOps & Code Search","Code Editors & IDEs","Browsers & Link Routing","Launchers, Docks & Clipboard","Input, Remote & Device Control","File, Media & Document Tools","Notes, Tasks & Mail","Privacy & Misc"]
+ORDER=["Tools & Utilities","Communication","Cloud Storage","Database","Development","Finance","Notes & Writing","Office","Productivity","Reading & Research","Input Methods","Graphics & Design","Video & Audio","Games","AI & Machine Learning"]
+SUBS=["Terminals & SSH","Network & Proxy","API & Traffic Debugging","System Monitors & Disk Tools","Download Managers","Git, DevOps & Code Search","Code Editors & IDEs","Browsers & Link Routing","Launchers, Docks & Clipboard","Input, Remote & Device Control","File, Media & Document Tools","Command-Line Utilities","Notes, Tasks & Mail","Security & Encryption","Privacy & Misc"]
 assert set(a['cat'] for a in d)<=set(ORDER), set(a['cat'] for a in d)-set(ORDER)
 assert set(a.get('sub') for a in d if a['cat']=='Tools & Utilities')<=set(SUBS)
 def anchor(g): return re.sub(r'[^a-z0-9 -]','',g.lower()).replace(' ','-')
@@ -38,9 +38,10 @@ h=open('index.html',encoding='utf-8').read()
 h=re.sub(r'const APPS=\[.*?\];\n',lambda m:'const APPS='+json.dumps(d,ensure_ascii=False)+';\n',h,count=1,flags=re.S)
 h=re.sub(r'\b\d+(?= open-source Rust desktop apps)',str(total),h)
 h=re.sub(r'(<span id="total">)\d+',rf'\g<1>{total}',h)
-h=re.sub(r'(data-cat="">All <span>)\d+',rf'\g<1>{total}',h)
-for c in ORDER:
-    ce=c.replace('&','&amp;')
-    h=re.sub(rf'(data-cat="{re.escape(ce)}">{re.escape(ce)} <span>)\d+',rf'\g<1>{cnt[c]}',h)
+chips='<div class="chips"><button class="chip on" data-cat="">All <span>%d</span></button>'%total+''.join(
+    f'<button class="chip" data-cat="{c.replace("&","&amp;")}">{c.replace("&","&amp;")} <span>{cnt[c]}</span></button>' for c in ORDER)+'</div>'
+h=re.sub(r'<div class="chips"><button class="chip on" data-cat="">.*?</div>',lambda m:chips,h,count=1)
+h=re.sub(r'const SUBS=\[.*?\];',lambda m:'const SUBS='+json.dumps(SUBS,ensure_ascii=False)+';',h,count=1)
+h=re.sub(r'const ORDER=\[.*?\];',lambda m:'const ORDER='+json.dumps(ORDER,ensure_ascii=False)+';',h,count=1)
 open('index.html','w',encoding='utf-8',newline='\n').write(h)
 print('regenerated',total)

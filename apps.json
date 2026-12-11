@@ -1000,7 +1000,7 @@
   "stars": 4090
  },
  {
-  "name": "Herdr",
+  "name": "Sheprd",
   "url": "https://github.com/sheprd-labs/sheprd",
   "repo": "sheprd-labs/sheprd",
   "desc": "A native client for viewing terminal sessions, workspaces, and agent activity.",
@@ -4258,5 +4258,2175 @@
   "note": "",
   "stars": 12769,
   "img": "https://raw.githubusercontent.com/orf/gping/main/images/readme-example.gif"
+ },
+ {
+  "name": "herdr",
+  "url": "https://github.com/herdrdev/herdr",
+  "repo": "herdrdev/herdr",
+  "desc": "A terminal runtime that runs and organizes coding agents in persistent sessions and workspaces.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 55167
+ },
+ {
+  "name": "rtk",
+  "url": "https://github.com/rtk-ai/rtk",
+  "repo": "rtk-ai/rtk",
+  "desc": "A CLI proxy that compresses the output of common dev commands to cut LLM token use.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 89480
+ },
+ {
+  "name": "goose",
+  "url": "https://github.com/aaif-goose/goose",
+  "repo": "aaif-goose/goose",
+  "desc": "An extensible AI agent that installs, runs, edits and tests code with any LLM, as a desktop app and CLI.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 57539
+ },
+ {
+  "name": "Codewhale",
+  "url": "https://github.com/codewhale-hq/Codewhale",
+  "repo": "codewhale-hq/Codewhale",
+  "desc": "A coding agent for the terminal, web and desktop with multi-agent runs, MCP and plugins.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 41240
+ },
+ {
+  "name": "llmfit",
+  "url": "https://github.com/AlexsJones/llmfit",
+  "repo": "AlexsJones/llmfit",
+  "desc": "Finds which AI models and providers run well on your hardware.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 39750
+ },
+ {
+  "name": "AIChat",
+  "url": "https://github.com/sigoden/aichat",
+  "repo": "sigoden/aichat",
+  "desc": "An all-in-one LLM CLI with a shell assistant, chat REPL, RAG, tools and agents for many providers.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 10653
+ },
+ {
+  "name": "Forge",
+  "url": "https://github.com/tailcallhq/forgecode",
+  "repo": "tailcallhq/forgecode",
+  "desc": "An AI pair programmer in the terminal that works with Claude, GPT, Gemini and 300+ other models.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 7643
+ },
+ {
+  "name": "ZeroClaw",
+  "url": "https://github.com/zeroclaw-labs/zeroclaw",
+  "repo": "zeroclaw-labs/zeroclaw",
+  "desc": "A small, autonomous AI personal assistant runtime with swappable models and tools.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 33740
+ },
+ {
+  "name": "Skills Manager",
+  "url": "https://github.com/xingkongliang/skills-manager",
+  "repo": "xingkongliang/skills-manager",
+  "desc": "A desktop app to manage and sync AI agent skills across Claude Code, Codex, Cursor and other tools.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 8066
+ },
+ {
+  "name": "abtop",
+  "url": "https://github.com/graykode/abtop",
+  "repo": "graykode/abtop",
+  "desc": "An htop-like monitor for AI coding agent sessions, tokens, context window and rate limits.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 3910
+ },
+ {
+  "name": "thClaws",
+  "url": "https://github.com/thClaws/thClaws",
+  "repo": "thClaws/thClaws",
+  "desc": "An AI agent harness with GUI, CLI, headless and web modes, MCP, skills and agent teams.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1281
+ },
+ {
+  "name": "Octomind",
+  "url": "https://github.com/Muvon/octomind",
+  "repo": "Muvon/octomind",
+  "desc": "An AI coding agent and runtime for the terminal, CI or a daemon, with any model and MCP.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 669
+ },
+ {
+  "name": "webclaw",
+  "url": "https://github.com/0xMassi/webclaw",
+  "repo": "0xMassi/webclaw",
+  "desc": "Local web scraping and crawling that extracts clean content for LLMs, as CLI, REST API and MCP server.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 2482
+ },
+ {
+  "name": "PaperPilot",
+  "url": "https://github.com/KrushnaVardhanReddy/PaperPilot",
+  "repo": "KrushnaVardhanReddy/PaperPilot",
+  "desc": "A local AI copilot for reading and querying documents.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 804
+ },
+ {
+  "name": "hcom",
+  "url": "https://github.com/aannoo/hcom",
+  "repo": "aannoo/hcom",
+  "desc": "Lets AI coding agents in different terminals message, watch and start each other.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 702
+ },
+ {
+  "name": "models",
+  "url": "https://github.com/reyamira/models",
+  "repo": "reyamira/models",
+  "desc": "A TUI and CLI for browsing AI models, benchmarks, coding agents and provider status.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 523
+ },
+ {
+  "name": "pixtuoid",
+  "url": "https://github.com/pixtuoid/pixtuoid",
+  "repo": "pixtuoid/pixtuoid",
+  "desc": "A pixel-art office that shows your AI coding agents at work.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 611
+ },
+ {
+  "name": "ai-usagebar",
+  "url": "https://github.com/akitaonrails/ai-usagebar",
+  "repo": "akitaonrails/ai-usagebar",
+  "desc": "A tray and status bar widget that shows usage and credits for Claude, GPT, GLM and OpenRouter plans.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 831
+ },
+ {
+  "name": "Litho (deepwiki-rs)",
+  "url": "https://github.com/sopaco/deepwiki-rs",
+  "repo": "sopaco/deepwiki-rs",
+  "desc": "Generates technical documentation and AI-ready context from a codebase.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "note": "",
+  "stars": 3183
+ },
+ {
+  "name": "Deno",
+  "url": "https://github.com/denoland/deno",
+  "repo": "denoland/deno",
+  "desc": "A secure runtime for JavaScript and TypeScript with built-in tooling.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 109170
+ },
+ {
+  "name": "Ruff",
+  "url": "https://github.com/astral-sh/ruff",
+  "repo": "astral-sh/ruff",
+  "desc": "A very fast Python linter and code formatter.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 51928
+ },
+ {
+  "name": "mise",
+  "url": "https://github.com/jdx/mise",
+  "repo": "jdx/mise",
+  "desc": "Manages dev tool versions, environment variables and project tasks.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 36950
+ },
+ {
+  "name": "Biome",
+  "url": "https://github.com/biomejs/biome",
+  "repo": "biomejs/biome",
+  "desc": "A fast formatter and linter for JavaScript, TypeScript, JSON and CSS.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 26428
+ },
+ {
+  "name": "Turborepo",
+  "url": "https://github.com/vercel/turborepo",
+  "repo": "vercel/turborepo",
+  "desc": "A high-performance build system for JavaScript and TypeScript monorepos.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 31465
+ },
+ {
+  "name": "mdBook",
+  "url": "https://github.com/rust-lang/mdBook",
+  "repo": "rust-lang/mdBook",
+  "desc": "Builds online books from Markdown files.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 22365
+ },
+ {
+  "name": "Wasmer",
+  "url": "https://github.com/wasmerio/wasmer",
+  "repo": "wasmerio/wasmer",
+  "desc": "A WebAssembly runtime for running sandboxed apps anywhere.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 21287
+ },
+ {
+  "name": "pixi",
+  "url": "https://github.com/prefix-dev/pixi",
+  "repo": "prefix-dev/pixi",
+  "desc": "A cross-platform package and environment manager built on the Conda ecosystem.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 8050
+ },
+ {
+  "name": "pkgx",
+  "url": "https://github.com/pkgxdev/pkgx",
+  "repo": "pkgxdev/pkgx",
+  "desc": "Runs any tool on demand without installing it system-wide.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 9941
+ },
+ {
+  "name": "zizmor",
+  "url": "https://github.com/zizmorcore/zizmor",
+  "repo": "zizmorcore/zizmor",
+  "desc": "A static analyzer that finds security problems in GitHub Actions workflows.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 7290
+ },
+ {
+  "name": "typos",
+  "url": "https://github.com/crate-ci/typos",
+  "repo": "crate-ci/typos",
+  "desc": "A source code spell checker with low false positives.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 4249
+ },
+ {
+  "name": "dprint",
+  "url": "https://github.com/dprint/dprint",
+  "repo": "dprint/dprint",
+  "desc": "A pluggable code formatting platform that runs many formatters through one tool.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 4158
+ },
+ {
+  "name": "rumdl",
+  "url": "https://github.com/rvben/rumdl",
+  "repo": "rvben/rumdl",
+  "desc": "A fast Markdown linter and formatter.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1736
+ },
+ {
+  "name": "dotenv-linter",
+  "url": "https://github.com/dotenv-linter/dotenv-linter",
+  "repo": "dotenv-linter/dotenv-linter",
+  "desc": "A linter for .env files.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 2122
+ },
+ {
+  "name": "mask",
+  "url": "https://github.com/jacobdeichert/mask",
+  "repo": "jacobdeichert/mask",
+  "desc": "A task runner whose tasks are defined in a Markdown file.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1632
+ },
+ {
+  "name": "dekit (mprocs)",
+  "url": "https://github.com/pvolok/dekit",
+  "repo": "pvolok/dekit",
+  "desc": "Runs several commands in parallel and shows each one's output in its own pane.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 2846
+ },
+ {
+  "name": "kondo",
+  "url": "https://github.com/tbillington/kondo",
+  "repo": "tbillington/kondo",
+  "desc": "Finds and cleans build artifacts and dependency folders across projects to free disk space.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 2620
+ },
+ {
+  "name": "Buck2",
+  "url": "https://github.com/meta/buck2",
+  "repo": "meta/buck2",
+  "desc": "A fast, multi-language build system from Meta.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 4554
+ },
+ {
+  "name": "release-plz",
+  "url": "https://github.com/release-plz/release-plz",
+  "repo": "release-plz/release-plz",
+  "desc": "Automates versioning, changelogs and publishing of Rust crates through release PRs.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1537
+ },
+ {
+  "name": "RustOwl",
+  "url": "https://github.com/cordx56/rustowl",
+  "repo": "cordx56/rustowl",
+  "desc": "Visualizes ownership and lifetimes in Rust code inside your editor.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 5282
+ },
+ {
+  "name": "PRQL",
+  "url": "https://github.com/PRQL/prql",
+  "repo": "PRQL/prql",
+  "desc": "A pipelined query language that compiles to SQL, with the prqlc compiler CLI.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 10960
+ },
+ {
+  "name": "Andromeda",
+  "url": "https://github.com/tryandromeda/andromeda",
+  "repo": "tryandromeda/andromeda",
+  "desc": "A JavaScript and TypeScript runtime built on the Nova engine.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 860
+ },
+ {
+  "name": "run",
+  "url": "https://github.com/Esubaalew/run",
+  "repo": "Esubaalew/run",
+  "desc": "A universal runner and REPL for many programming languages.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 936
+ },
+ {
+  "name": "version-manager (vmr)",
+  "url": "https://github.com/gvcgo/version-manager",
+  "repo": "gvcgo/version-manager",
+  "desc": "A version manager for many SDKs and languages.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1341
+ },
+ {
+  "name": "Foundry",
+  "url": "https://github.com/foundry-rs/foundry",
+  "repo": "foundry-rs/foundry",
+  "desc": "A toolkit for building, testing and deploying Ethereum smart contracts.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 10803
+ },
+ {
+  "name": "mirrord",
+  "url": "https://github.com/metalbear-co/mirrord",
+  "repo": "metalbear-co/mirrord",
+  "desc": "Runs a local process as if it were a pod in your Kubernetes cluster.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 5455
+ },
+ {
+  "name": "rustup",
+  "url": "https://github.com/rust-lang/rustup",
+  "repo": "rust-lang/rustup",
+  "desc": "The official installer and version manager for the Rust toolchain.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 7172
+ },
+ {
+  "name": "Markdown Oxide",
+  "url": "https://github.com/Feel-ix-343/markdown-oxide",
+  "repo": "Feel-ix-343/markdown-oxide",
+  "desc": "A language server for Markdown personal knowledge management, compatible with Obsidian-style notes.",
+  "cat": "Development",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 2356
+ },
+ {
+  "name": "Turso",
+  "url": "https://github.com/tursodatabase/turso",
+  "repo": "tursodatabase/turso",
+  "desc": "An SQLite-compatible SQL database with a command-line shell.",
+  "cat": "Database",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 25531
+ },
+ {
+  "name": "Tabiew",
+  "url": "https://github.com/shshemi/tabiew",
+  "repo": "shshemi/tabiew",
+  "desc": "A terminal app to view and query CSV, TSV, Parquet and other tabular files with SQL.",
+  "cat": "Database",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 3203
+ },
+ {
+  "name": "qsv",
+  "url": "https://github.com/dathere/qsv",
+  "repo": "dathere/qsv",
+  "desc": "A fast command-line toolkit for querying, cleaning and transforming CSV data.",
+  "cat": "Database",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 3999
+ },
+ {
+  "name": "ArtCraft",
+  "url": "https://github.com/storytold/artcraft",
+  "repo": "storytold/artcraft",
+  "desc": "A creative app for artists, designers and filmmakers that combines AI image and video tools with a 3D scene editor.",
+  "cat": "Graphics & Design",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 43469
+ },
+ {
+  "name": "LightCraft",
+  "url": "https://github.com/storytold/lightcraft",
+  "repo": "storytold/lightcraft",
+  "desc": "A non-destructive photo editor.",
+  "cat": "Graphics & Design",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "Windows nightly builds",
+  "stars": 16895
+ },
+ {
+  "name": "VectorCraft",
+  "url": "https://github.com/storytold/vectorcraft",
+  "repo": "storytold/vectorcraft",
+  "desc": "A vector illustration tool.",
+  "cat": "Graphics & Design",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 12478
+ },
+ {
+  "name": "EffectCraft",
+  "url": "https://github.com/storytold/effectcraft",
+  "repo": "storytold/effectcraft",
+  "desc": "A motion graphics and compositing tool.",
+  "cat": "Graphics & Design",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "Windows nightly builds",
+  "stars": 9754
+ },
+ {
+  "name": "CADCraft",
+  "url": "https://github.com/storytold/cadcraft",
+  "repo": "storytold/cadcraft",
+  "desc": "A computer-aided design and drafting application.",
+  "cat": "Graphics & Design",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "Windows nightly builds",
+  "stars": 8943
+ },
+ {
+  "name": "VTracer",
+  "url": "https://github.com/visioncortex/vtracer",
+  "repo": "visioncortex/vtracer",
+  "desc": "Converts raster images such as photos and pixel art into SVG vector graphics.",
+  "cat": "Graphics & Design",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 7747
+ },
+ {
+  "name": "oxipng",
+  "url": "https://github.com/oxipng/oxipng",
+  "repo": "oxipng/oxipng",
+  "desc": "A multithreaded lossless PNG optimizer.",
+  "cat": "Graphics & Design",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 4367
+ },
+ {
+  "name": "AutoShade",
+  "url": "https://github.com/skymanbp/autoshade",
+  "repo": "skymanbp/autoshade",
+  "desc": "An AI-assisted RAW photo developer.",
+  "cat": "Graphics & Design",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 990
+ },
+ {
+  "name": "ncspot",
+  "url": "https://github.com/hrkfdn/ncspot",
+  "repo": "hrkfdn/ncspot",
+  "desc": "A terminal Spotify client inspired by ncmpc.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "Requires Spotify Premium",
+  "stars": 6827
+ },
+ {
+  "name": "termusic",
+  "url": "https://github.com/tramhao/termusic",
+  "repo": "tramhao/termusic",
+  "desc": "A terminal music player for local files and podcasts.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 2262
+ },
+ {
+  "name": "spotatui",
+  "url": "https://github.com/LargeModGames/spotatui",
+  "repo": "LargeModGames/spotatui",
+  "desc": "A desktop and terminal music player for Spotify, YouTube, local files, Subsonic and radio.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1928
+ },
+ {
+  "name": "Polaris",
+  "url": "https://github.com/agersant/polaris",
+  "repo": "agersant/polaris",
+  "desc": "A self-hosted music streaming server for your own collection.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 2750
+ },
+ {
+  "name": "Patina",
+  "url": "https://github.com/jzbz/patina",
+  "repo": "jzbz/patina",
+  "desc": "An mpv-based media player with Jellyfin and YouTube clients.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 529
+ },
+ {
+  "name": "PinePods",
+  "url": "https://github.com/madeofpendletonwool/PinePods",
+  "repo": "madeofpendletonwool/PinePods",
+  "desc": "A self-hosted podcast manager with desktop clients for playing, downloading and tracking podcasts.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1133
+ },
+ {
+  "name": "Rnote",
+  "url": "https://github.com/flxzt/rnote",
+  "repo": "flxzt/rnote",
+  "desc": "A vector-based app for sketching and handwritten notes, made for pen input.",
+  "cat": "Notes & Writing",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 11961
+ },
+ {
+  "name": "Velotype",
+  "url": "https://github.com/manyougz/velotype",
+  "repo": "manyougz/velotype",
+  "desc": "A native Markdown editor built with GPUI.",
+  "cat": "Notes & Writing",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 677
+ },
+ {
+  "name": "rucola",
+  "url": "https://github.com/Linus-Mussmaecher/rucola",
+  "repo": "Linus-Mussmaecher/rucola",
+  "desc": "A terminal-based Markdown note manager with links, tags and statistics.",
+  "cat": "Notes & Writing",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 552
+ },
+ {
+  "name": "Saga Reader",
+  "url": "https://github.com/sopaco/saga-reader",
+  "repo": "sopaco/saga-reader",
+  "desc": "An AI-powered reader that collects and summarizes internet news and feeds.",
+  "cat": "Reading & Research",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "note": "",
+  "stars": 514
+ },
+ {
+  "name": "kalker",
+  "url": "https://github.com/PaddiM8/kalker",
+  "repo": "PaddiM8/kalker",
+  "desc": "A scientific calculator with math syntax, user-defined functions, complex numbers and calculus.",
+  "cat": "Productivity",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1941
+ },
+ {
+  "name": "fend",
+  "url": "https://github.com/printfn/fend",
+  "repo": "printfn/fend",
+  "desc": "An arbitrary-precision calculator with unit conversion.",
+  "cat": "Productivity",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1080
+ },
+ {
+  "name": "tuxedo",
+  "url": "https://github.com/webstonehq/tuxedo",
+  "repo": "webstonehq/tuxedo",
+  "desc": "A keyboard-driven terminal UI for todo.txt task lists.",
+  "cat": "Productivity",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1923
+ },
+ {
+  "name": "bartib",
+  "url": "https://github.com/nikolassv/bartib",
+  "repo": "nikolassv/bartib",
+  "desc": "A command-line time tracker that logs activities to a plain text file and builds reports.",
+  "cat": "Productivity",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 858
+ },
+ {
+  "name": "CookCLI",
+  "url": "https://github.com/cooklang/cookcli",
+  "repo": "cooklang/cookcli",
+  "desc": "A command-line recipe manager for Cooklang recipes with a built-in web server.",
+  "cat": "Productivity",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1468
+ },
+ {
+  "name": "kanzo",
+  "url": "https://github.com/emanuele-em/kanzo",
+  "repo": "emanuele-em/kanzo",
+  "desc": "A tiny self-hosted kanban board shared by people and AI agents.",
+  "cat": "Productivity",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1482
+ },
+ {
+  "name": "Woxi",
+  "url": "https://github.com/ad-si/Woxi",
+  "repo": "ad-si/Woxi",
+  "desc": "An interpreter for the Wolfram Language, with a notebook-style desktop studio.",
+  "cat": "Productivity",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1008
+ },
+ {
+  "name": "tickrs",
+  "url": "https://github.com/tarkah/tickrs",
+  "repo": "tarkah/tickrs",
+  "desc": "Shows real-time stock and crypto ticker charts in the terminal.",
+  "cat": "Finance",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1716
+ },
+ {
+  "name": "Longbridge Terminal",
+  "url": "https://github.com/longbridge/longbridge-terminal",
+  "repo": "longbridge/longbridge-terminal",
+  "desc": "A CLI for the Longbridge trading platform with real-time market data, portfolio and trading.",
+  "cat": "Finance",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1074
+ },
+ {
+  "name": "Arnis",
+  "url": "https://github.com/louis-e/arnis",
+  "repo": "louis-e/arnis",
+  "desc": "Generates real-world locations in Minecraft from map data.",
+  "cat": "Games",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 19044
+ },
+ {
+  "name": "doukutsu-rs",
+  "url": "https://github.com/doukutsu-rs/doukutsu-rs",
+  "repo": "doukutsu-rs/doukutsu-rs",
+  "desc": "A faithful open-source remake of the Cave Story engine.",
+  "cat": "Games",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "Requires Cave Story game data",
+  "stars": 1336
+ },
+ {
+  "name": "Zemeroth",
+  "url": "https://github.com/ozkriff/zemeroth",
+  "repo": "ozkriff/zemeroth",
+  "desc": "A minimalist 2D turn-based tactical game.",
+  "cat": "Games",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1464
+ },
+ {
+  "name": "Rusted Ruins",
+  "url": "https://github.com/garkimasera/rusted-ruins",
+  "repo": "garkimasera/rusted-ruins",
+  "desc": "An open-world roguelike with pixel art, wilderness and ruins to explore.",
+  "cat": "Games",
+  "platforms": [
+   "Windows",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 563
+ },
+ {
+  "name": "chess-tui",
+  "url": "https://github.com/thomas-mauran/chess-tui",
+  "repo": "thomas-mauran/chess-tui",
+  "desc": "Play chess in the terminal against Stockfish, friends or on Lichess.",
+  "cat": "Games",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1240
+ },
+ {
+  "name": "tetro-tui",
+  "url": "https://github.com/Strophox/tetro-tui",
+  "repo": "Strophox/tetro-tui",
+  "desc": "A customizable tetromino-stacking game for the terminal.",
+  "cat": "Games",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 773
+ },
+ {
+  "name": "GitType",
+  "url": "https://github.com/unhappychoice/gittype",
+  "repo": "unhappychoice/gittype",
+  "desc": "A typing game that uses your own source code as practice text.",
+  "cat": "Games",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1684
+ },
+ {
+  "name": "ferium",
+  "url": "https://github.com/gorilla-devs/ferium",
+  "repo": "gorilla-devs/ferium",
+  "desc": "A CLI for managing Minecraft mods and modpacks from Modrinth, CurseForge and GitHub.",
+  "cat": "Games",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 1439
+ },
+ {
+  "name": "Game Save Manager",
+  "url": "https://github.com/mcthesw/game-save-manager",
+  "repo": "mcthesw/game-save-manager",
+  "desc": "Backs up and restores PC game saves.",
+  "cat": "Games",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "stars": 1163
+ },
+ {
+  "name": "Heronite",
+  "url": "https://github.com/RafaelGoulartB/Heronite",
+  "repo": "RafaelGoulartB/Heronite",
+  "desc": "A game launcher that collects Steam, Epic, GOG and emulator games in one library.",
+  "cat": "Games",
+  "platforms": [
+   "Windows",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 567
+ },
+ {
+  "name": "brush",
+  "url": "https://github.com/reubeno/brush",
+  "repo": "reubeno/brush",
+  "desc": "A bash- and POSIX-compatible shell.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Terminals & SSH",
+  "stars": 2506
+ },
+ {
+  "name": "OmnySSH",
+  "url": "https://github.com/timhartmann7/omnyssh",
+  "repo": "timhartmann7/omnyssh",
+  "desc": "An SSH client and server manager with GUI and TUI, tabbed terminals, SFTP and live metrics.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Terminals & SSH",
+  "stars": 1355
+ },
+ {
+  "name": "IntelliShell",
+  "url": "https://github.com/lasantosr/intelli-shell",
+  "repo": "lasantosr/intelli-shell",
+  "desc": "Bookmarks, searches and fills in command templates in your shell.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Terminals & SSH",
+  "stars": 1319
+ },
+ {
+  "name": "McFly",
+  "url": "https://github.com/cantino/mcfly",
+  "repo": "cantino/mcfly",
+  "desc": "Replaces shell history search with a smarter, context-aware search.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Terminals & SSH",
+  "stars": 7838
+ },
+ {
+  "name": "rathole",
+  "url": "https://github.com/rathole-org/rathole",
+  "repo": "rathole-org/rathole",
+  "desc": "A lightweight reverse proxy for NAT traversal, an alternative to frp and ngrok.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Network & Proxy",
+  "stars": 14542
+ },
+ {
+  "name": "bore",
+  "url": "https://github.com/ekzhang/bore",
+  "repo": "ekzhang/bore",
+  "desc": "A simple CLI for exposing local ports through a tunnel.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Network & Proxy",
+  "stars": 11665
+ },
+ {
+  "name": "Nostr VPN",
+  "url": "https://github.com/mmalmi/nostr-vpn",
+  "repo": "mmalmi/nostr-vpn",
+  "desc": "A private mesh VPN with local keys and no provider account.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Network & Proxy",
+  "stars": 1276
+ },
+ {
+  "name": "miniserve",
+  "url": "https://github.com/svenstaro/miniserve",
+  "repo": "svenstaro/miniserve",
+  "desc": "Serves files and folders over HTTP from the command line.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Network & Proxy",
+  "stars": 8227
+ },
+ {
+  "name": "simple-http-server",
+  "url": "https://github.com/TheWaWaR/simple-http-server",
+  "repo": "TheWaWaR/simple-http-server",
+  "desc": "A simple static file HTTP server with uploads and HTTPS.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Network & Proxy",
+  "stars": 3480
+ },
+ {
+  "name": "AdGuardian-Term",
+  "url": "https://github.com/lissy93/AdGuardian-Term",
+  "repo": "lissy93/AdGuardian-Term",
+  "desc": "Real-time traffic monitoring and statistics for an AdGuard Home instance in the terminal.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "Requires AdGuard Home",
+  "sub": "Network & Proxy",
+  "stars": 1696
+ },
+ {
+  "name": "SiteOne Crawler",
+  "url": "https://github.com/janreges/siteone-crawler",
+  "repo": "janreges/siteone-crawler",
+  "desc": "A website crawler and analyzer for SEO, security, accessibility and performance.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Network & Proxy",
+  "stars": 1044
+ },
+ {
+  "name": "Proxelar",
+  "url": "https://github.com/emanuele-em/proxelar",
+  "repo": "emanuele-em/proxelar",
+  "desc": "A scriptable proxy for inspecting, intercepting, replaying and rewriting HTTP(S) and WebSocket traffic.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "API & Traffic Debugging",
+  "stars": 1127
+ },
+ {
+  "name": "procs",
+  "url": "https://github.com/dalance/procs",
+  "repo": "dalance/procs",
+  "desc": "A modern replacement for ps with colored, searchable process lists.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "System Monitors & Disk Tools",
+  "stars": 6383
+ },
+ {
+  "name": "bandwhich",
+  "url": "https://github.com/imsnif/bandwhich",
+  "repo": "imsnif/bandwhich",
+  "desc": "Shows current network bandwidth use by process, connection and remote host.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "Requires Npcap",
+  "sub": "System Monitors & Disk Tools",
+  "stars": 12275
+ },
+ {
+  "name": "netwatch",
+  "url": "https://github.com/matthart1983/netwatch",
+  "repo": "matthart1983/netwatch",
+  "desc": "Network diagnostics in the terminal for traffic, connections and network behaviour.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "System Monitors & Disk Tools",
+  "stars": 4453
+ },
+ {
+  "name": "diskwatch",
+  "url": "https://github.com/matthart1983/diskwatch",
+  "repo": "matthart1983/diskwatch",
+  "desc": "Read-only disk diagnostics in the terminal: activity, capacity, health and busy files.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "System Monitors & Disk Tools",
+  "stars": 574
+ },
+ {
+  "name": "pik",
+  "url": "https://github.com/jacek-kurlit/pik",
+  "repo": "jacek-kurlit/pik",
+  "desc": "Interactively find and kill processes from the terminal.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "System Monitors & Disk Tools",
+  "stars": 591
+ },
+ {
+  "name": "Pueue",
+  "url": "https://github.com/Nukesor/pueue",
+  "repo": "Nukesor/pueue",
+  "desc": "Queues and manages long-running shell commands in the background.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "System Monitors & Disk Tools",
+  "stars": 6486
+ },
+ {
+  "name": "fclones",
+  "url": "https://github.com/pkolaczk/fclones",
+  "repo": "pkolaczk/fclones",
+  "desc": "A fast duplicate file finder and remover.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "System Monitors & Disk Tools",
+  "stars": 3036
+ },
+ {
+  "name": "Scaphandre",
+  "url": "https://github.com/hubblo-org/scaphandre",
+  "repo": "hubblo-org/scaphandre",
+  "desc": "Measures the energy consumption of systems and applications.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "System Monitors & Disk Tools",
+  "stars": 2022
+ },
+ {
+  "name": "hydra",
+  "url": "https://github.com/ja7ad/hydra",
+  "repo": "ja7ad/hydra",
+  "desc": "A multi-source file download engine with resume and retries.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Download Managers",
+  "stars": 1589
+ },
+ {
+  "name": "gitoxide",
+  "url": "https://github.com/GitoxideLabs/gitoxide",
+  "repo": "GitoxideLabs/gitoxide",
+  "desc": "A pure Rust implementation of Git with the gix and ein command-line tools.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Git, DevOps & Code Search",
+  "stars": 12221
+ },
+ {
+  "name": "git-cliff",
+  "url": "https://github.com/orhun/git-cliff",
+  "repo": "orhun/git-cliff",
+  "desc": "Generates changelogs from Git history using conventional commits.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Git, DevOps & Code Search",
+  "stars": 12471
+ },
+ {
+  "name": "prek",
+  "url": "https://github.com/j178/prek",
+  "repo": "j178/prek",
+  "desc": "A fast Git hook manager, a drop-in alternative to pre-commit.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Git, DevOps & Code Search",
+  "stars": 8929
+ },
+ {
+  "name": "Worktrunk",
+  "url": "https://github.com/max-sixty/worktrunk",
+  "repo": "max-sixty/worktrunk",
+  "desc": "A CLI for managing Git worktrees, designed for running AI agents in parallel.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Git, DevOps & Code Search",
+  "stars": 13011
+ },
+ {
+  "name": "onefetch",
+  "url": "https://github.com/o2sh/onefetch",
+  "repo": "o2sh/onefetch",
+  "desc": "Shows a summary of a Git repository's project and code stats in the terminal.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Git, DevOps & Code Search",
+  "stars": 12106
+ },
+ {
+  "name": "gitlogue",
+  "url": "https://github.com/unhappychoice/gitlogue",
+  "repo": "unhappychoice/gitlogue",
+  "desc": "Replays Git commits as animated typing in the terminal.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Git, DevOps & Code Search",
+  "stars": 5304
+ },
+ {
+  "name": "GitQL",
+  "url": "https://github.com/AmrDeveloper/GQL",
+  "repo": "AmrDeveloper/GQL",
+  "desc": "Queries Git repositories with an SQL-like language.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Git, DevOps & Code Search",
+  "stars": 3508
+ },
+ {
+  "name": "tuicr",
+  "url": "https://github.com/agavra/tuicr",
+  "repo": "agavra/tuicr",
+  "desc": "A terminal code review tool with Vim keybindings.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Git, DevOps & Code Search",
+  "stars": 3779
+ },
+ {
+  "name": "oxker",
+  "url": "https://github.com/mrjackwills/oxker",
+  "repo": "mrjackwills/oxker",
+  "desc": "A terminal UI to view and control Docker containers.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Git, DevOps & Code Search",
+  "stars": 2108
+ },
+ {
+  "name": "ripgrep-all",
+  "url": "https://github.com/phiresky/ripgrep-all",
+  "repo": "phiresky/ripgrep-all",
+  "desc": "Searches inside PDFs, e-books, Office documents and archives with ripgrep.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Git, DevOps & Code Search",
+  "stars": 9966
+ },
+ {
+  "name": "scooter",
+  "url": "https://github.com/thomasschafer/scooter",
+  "repo": "thomasschafer/scooter",
+  "desc": "Interactive find-and-replace across files in the terminal.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Git, DevOps & Code Search",
+  "stars": 1309
+ },
+ {
+  "name": "Fresh",
+  "url": "https://github.com/sinelaw/fresh",
+  "repo": "sinelaw/fresh",
+  "desc": "A terminal IDE and text editor that is easy to learn, with a desktop build.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Code Editors & IDEs",
+  "stars": 9702
+ },
+ {
+  "name": "Ox",
+  "url": "https://github.com/curlpipe/ox",
+  "repo": "curlpipe/ox",
+  "desc": "A simple but flexible terminal text editor.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Code Editors & IDEs",
+  "stars": 3757
+ },
+ {
+  "name": "Ki Editor",
+  "url": "https://github.com/ki-editor/ki-editor",
+  "repo": "ki-editor/ki-editor",
+  "desc": "A multi-cursor modal editor built on syntax-aware selections.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Code Editors & IDEs",
+  "stars": 997
+ },
+ {
+  "name": "kibi",
+  "url": "https://github.com/ilai-deutel/kibi",
+  "repo": "ilai-deutel/kibi",
+  "desc": "A tiny terminal text editor written in under 1024 lines of code.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Code Editors & IDEs",
+  "stars": 1967
+ },
+ {
+  "name": "Servo",
+  "url": "https://github.com/servo/servo",
+  "repo": "servo/servo",
+  "desc": "An experimental parallel web browser engine with a demo browser.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "Nightly builds",
+  "sub": "Browsers & Link Routing",
+  "stars": 38827
+ },
+ {
+  "name": "OBDium",
+  "url": "https://github.com/provrb/obdium",
+  "repo": "provrb/obdium",
+  "desc": "On-board diagnostics software for reading car data through an OBD-II adapter.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Input, Remote & Device Control",
+  "stars": 529
+ },
+ {
+  "name": "Rayhunter",
+  "url": "https://github.com/EFForg/rayhunter",
+  "repo": "EFForg/rayhunter",
+  "desc": "Detects cell-site simulators (IMSI catchers) using a supported mobile hotspot; installed from your PC.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "Requires a supported hotspot",
+  "sub": "Input, Remote & Device Control",
+  "stars": 6121
+ },
+ {
+  "name": "lsd",
+  "url": "https://github.com/lsd-rs/lsd",
+  "repo": "lsd-rs/lsd",
+  "desc": "A modern ls replacement with colors, icons and tree view.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "File, Media & Document Tools",
+  "stars": 16455
+ },
+ {
+  "name": "hexyl",
+  "url": "https://github.com/sharkdp/hexyl",
+  "repo": "sharkdp/hexyl",
+  "desc": "A colored command-line hex viewer.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "File, Media & Document Tools",
+  "stars": 10468
+ },
+ {
+  "name": "mcat",
+  "url": "https://github.com/Skardyy/mcat",
+  "repo": "Skardyy/mcat",
+  "desc": "Views images, videos, PDFs and Markdown in the terminal.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "File, Media & Document Tools",
+  "stars": 1494
+ },
+ {
+  "name": "nomino",
+  "url": "https://github.com/yaa110/nomino",
+  "repo": "yaa110/nomino",
+  "desc": "A batch file renaming tool using regex, sorting and maps.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "File, Media & Document Tools",
+  "stars": 715
+ },
+ {
+  "name": "fuc",
+  "url": "https://github.com/SUPERCILEX/fuc",
+  "repo": "SUPERCILEX/fuc",
+  "desc": "Fast parallel replacements for rm and cp (rmz and cpz).",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "File, Media & Document Tools",
+  "stars": 539
+ },
+ {
+  "name": "Elio",
+  "url": "https://github.com/elio-fm/elio",
+  "repo": "elio-fm/elio",
+  "desc": "A fast, batteries-included terminal file manager.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "File, Media & Document Tools",
+  "stars": 936
+ },
+ {
+  "name": "rustic",
+  "url": "https://github.com/rustic-rs/rustic",
+  "repo": "rustic-rs/rustic",
+  "desc": "Fast, encrypted, deduplicated backups, compatible with restic repositories.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "File, Media & Document Tools",
+  "stars": 3513
+ },
+ {
+  "name": "Chipmunk",
+  "url": "https://github.com/esrlabs/chipmunk",
+  "repo": "esrlabs/chipmunk",
+  "desc": "A log file viewer and analyzer for very large files.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "File, Media & Document Tools",
+  "stars": 876
+ },
+ {
+  "name": "tailspin",
+  "url": "https://github.com/bensadeh/tailspin",
+  "repo": "bensadeh/tailspin",
+  "desc": "Highlights log files for easier reading.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "File, Media & Document Tools",
+  "stars": 8195
+ },
+ {
+  "name": "jnv",
+  "url": "https://github.com/ynqa/jnv",
+  "repo": "ynqa/jnv",
+  "desc": "An interactive JSON viewer and jq filter editor.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Command-Line Utilities",
+  "stars": 6141
+ },
+ {
+  "name": "jsongrep",
+  "url": "https://github.com/micahkepe/jsongrep",
+  "repo": "micahkepe/jsongrep",
+  "desc": "A path query tool for JSON, YAML, TOML and other formats.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Command-Line Utilities",
+  "stars": 678
+ },
+ {
+  "name": "mq",
+  "url": "https://github.com/harehare/mq",
+  "repo": "harehare/mq",
+  "desc": "A jq-like query language for processing Markdown on the command line.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Command-Line Utilities",
+  "stars": 1093
+ },
+ {
+  "name": "hck",
+  "url": "https://github.com/sstadick/hck",
+  "repo": "sstadick/hck",
+  "desc": "A faster, friendlier cut for splitting columns of text.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Command-Line Utilities",
+  "stars": 745
+ },
+ {
+  "name": "sig",
+  "url": "https://github.com/ynqa/sig",
+  "repo": "ynqa/sig",
+  "desc": "Interactive grep over streaming input.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Command-Line Utilities",
+  "stars": 775
+ },
+ {
+  "name": "grex",
+  "url": "https://github.com/pemistahl/grex",
+  "repo": "pemistahl/grex",
+  "desc": "Generates regular expressions from example strings.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Command-Line Utilities",
+  "stars": 8324
+ },
+ {
+  "name": "pastel",
+  "url": "https://github.com/sharkdp/pastel",
+  "repo": "sharkdp/pastel",
+  "desc": "Generates, analyzes, converts and manipulates colors from the command line.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Command-Line Utilities",
+  "stars": 6718
+ },
+ {
+  "name": "skim",
+  "url": "https://github.com/skim-rs/skim",
+  "repo": "skim-rs/skim",
+  "desc": "A fuzzy finder for the command line, similar to fzf.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Command-Line Utilities",
+  "stars": 7037
+ },
+ {
+  "name": "television",
+  "url": "https://github.com/alexpasmantier/television",
+  "repo": "alexpasmantier/television",
+  "desc": "A fast, hackable fuzzy finder for files, text and other sources.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Command-Line Utilities",
+  "stars": 6468
+ },
+ {
+  "name": "weathr",
+  "url": "https://github.com/Veirt/weathr",
+  "repo": "Veirt/weathr",
+  "desc": "A terminal weather app with ASCII animations.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Command-Line Utilities",
+  "stars": 3110
+ },
+ {
+  "name": "wthrr",
+  "url": "https://github.com/ttytm/wthrr-the-weathercrab",
+  "repo": "ttytm/wthrr-the-weathercrab",
+  "desc": "A weather companion for the terminal.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Command-Line Utilities",
+  "stars": 501
+ },
+ {
+  "name": "envio",
+  "url": "https://github.com/humblepenguinn/envio",
+  "repo": "humblepenguinn/envio",
+  "desc": "Stores and manages encrypted environment variable profiles.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Security & Encryption",
+  "stars": 992
+ },
+ {
+  "name": "rage",
+  "url": "https://github.com/str4d/rage",
+  "repo": "str4d/rage",
+  "desc": "A simple, modern file encryption tool implementing the age format.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Security & Encryption",
+  "stars": 3788
+ },
+ {
+  "name": "ssh-vault",
+  "url": "https://github.com/ssh-vault/ssh-vault",
+  "repo": "ssh-vault/ssh-vault",
+  "desc": "Encrypts and decrypts secrets with SSH keys.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Security & Encryption",
+  "stars": 512
+ },
+ {
+  "name": "RustScan",
+  "url": "https://github.com/bee-san/RustScan",
+  "repo": "bee-san/RustScan",
+  "desc": "A fast port scanner that can pipe results into Nmap.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Security & Encryption",
+  "stars": 20915
+ },
+ {
+  "name": "feroxbuster",
+  "url": "https://github.com/epi052/feroxbuster",
+  "repo": "epi052/feroxbuster",
+  "desc": "A fast recursive content discovery tool for web security testing.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "sub": "Security & Encryption",
+  "stars": 8221
  }
 ]
