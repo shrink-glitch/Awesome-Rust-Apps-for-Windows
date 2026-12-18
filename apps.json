@@ -8476,5 +8476,18 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/sopaco/cowork-forge/main/assets/clarify_snapshot_gui.jpg",
   "stars": 110
+ },
+ {
+  "name": "Praxi-Bot",
+  "url": "https://github.com/emreocell/Praxi-Bot",
+  "repo": "emreocell/Praxi-Bot",
+  "desc": "A local-first AI agent platform that runs bots on your own computer, with a desktop app and CLI, permission checks before actions, and local or cloud models.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "Linux"
+  ],
+  "note": "Alpha",
+  "stars": 32
  }
 ]
