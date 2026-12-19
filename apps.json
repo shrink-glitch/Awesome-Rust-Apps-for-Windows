@@ -8488,5 +8488,33 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png"
+ },
+ {
+  "name": "BoltTorrent",
+  "url": "https://github.com/Piwqust/BoltTorrent",
+  "repo": "Piwqust/BoltTorrent",
+  "desc": "A BitTorrent client on an rqbit-based engine, with a native GPUI window and a qBittorrent-compatible Web UI and WebAPI.",
+  "cat": "Tools & Utilities",
+  "sub": "Download Managers",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "note": "",
+  "img": "https://raw.githubusercontent.com/Piwqust/BoltTorrent/main/docs/media/looks-light.png"
+ },
+ {
+  "name": "DeepL Rust",
+  "url": "https://github.com/Piwqust/deepl-rust",
+  "repo": "Piwqust/deepl-rust",
+  "desc": "An unofficial desktop client for DeepL translation and DeepL Write, with a Ctrl+C+C popup, document translation and screen OCR.",
+  "cat": "Productivity",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "Requires a DeepL account",
+  "img": "https://raw.githubusercontent.com/Piwqust/deepl-rust/main/docs/screenshots/main-translate-light.png"
  }
 ]
