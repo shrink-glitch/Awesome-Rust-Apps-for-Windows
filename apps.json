@@ -5170,6 +5170,20 @@
   "stars": 1925
  },
  {
+  "name": "sonora-tui",
+  "url": "https://github.com/ColinTenaguillo/sonora-tui",
+  "repo": "ColinTenaguillo/sonora-tui",
+  "desc": "Terminal music player for TIDAL, Spotify, Apple Music, Deezer, SoundCloud, YouTube Music, Subsonic/Navidrome, Jellyfin, Plex and local files.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "TIDAL, Spotify and Apple Music need a paid subscription",
+  "img": "https://raw.githubusercontent.com/ColinTenaguillo/sonora-tui/main/docs/preview.png"
+ },
+ {
   "name": "Polaris",
   "url": "https://github.com/agersant/polaris",
   "repo": "agersant/polaris",
