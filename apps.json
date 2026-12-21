@@ -8487,5 +8487,18 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 310
+ },
+ {
+  "name": "computer-use-mini",
+  "url": "https://github.com/joenayer/computer-use-mini",
+  "repo": "joenayer/computer-use-mini",
+  "desc": "Single-binary Rust MCP server for background desktop, shell, filesystem, PTY, and signed-in Chrome automation.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": ""
  }
 ]
