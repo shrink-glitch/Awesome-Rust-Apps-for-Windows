@@ -8018,6 +8018,18 @@
   "stars": 137
  },
  {
+  "name": "ZeroLog Native Music Player",
+  "url": "https://github.com/ZerologCH/native-music-player",
+  "repo": "ZerologCH/native-music-player",
+  "desc": "Music player for local audio (FLAC/MP3/AAC/OGG/WAV), live radio, Spotify, and YouTube Music.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows",
+   "Linux"
+  ],
+  "note": "Prebuilt Windows x64 binary on v0.1.1"
+ },
+ {
   "name": "The Human Box",
   "url": "https://github.com/1homsi/thehumanbox",
   "repo": "1homsi/thehumanbox",
