@@ -7667,7 +7667,19 @@
   "stars": 66
  },
  {
-  "name": "RustFinance",
+  "name": "WinBelt",
+    "url": "https://github.com/LexianLix/WinBelt",
+    "repo": "LexianLix/WinBelt",
+    "desc": "Native Rust runtime and AppContainer sandbox for AI coding agents on Windows, with Unix-style commands and an MCP server.",
+    "cat": "Development",
+    "sub": "",
+    "platforms": [
+      "Windows"
+    ],
+    "note": ""
+  },
+  {
+    "name": "RustFinance",
   "url": "https://github.com/Ashutosh0x/rust-finance",
   "repo": "Ashutosh0x/rust-finance",
   "desc": "A trading terminal with multi-exchange data, execution and risk models.",
