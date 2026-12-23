@@ -7205,6 +7205,18 @@
   "stars": 185
  },
  {
+  "name": "File Labs",
+  "url": "https://github.com/limburatorul/file-labs",
+  "repo": "limburatorul/file-labs",
+  "desc": "Dual-pane file manager with tabs, Quick View, folder sizes and a copy engine that asks about every conflict once.",
+  "cat": "Tools & Utilities",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "sub": "File, Media & Document Tools"
+ },
+ {
   "name": "rust-parallel",
   "url": "https://github.com/aaronriekenberg/rust-parallel",
   "repo": "aaronriekenberg/rust-parallel",
