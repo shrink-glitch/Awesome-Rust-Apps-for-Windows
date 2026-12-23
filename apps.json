@@ -8487,5 +8487,20 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 310
+ },
+ {
+  "name": "Floe",
+  "url": "https://github.com/jollaman999/floe",
+  "repo": "jollaman999/floe",
+  "desc": "Low-latency software KVM built for high polling rate mice. Shares one mouse and keyboard between Windows, macOS and Linux computers, with clipboard and file drag across the screen edge.",
+  "cat": "Tools & Utilities",
+  "sub": "Input, Remote & Device Control",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "img": "https://raw.githubusercontent.com/jollaman999/floe/main/docs/kvm-0.3.2.gif"
  }
 ]
