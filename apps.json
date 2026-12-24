@@ -8487,5 +8487,19 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 310
+ },
+ {
+  "name": "Rosier",
+  "url": "https://github.com/nao1215/rosier",
+  "repo": "nao1215/rosier",
+  "desc": "Viewer for folders of comics (CBZ, CBR, CB7, PDF), pictures and videos, with two-page spreads and right-to-left reading.",
+  "cat": "Reading & Research",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "img": "https://raw.githubusercontent.com/nao1215/rosier/main/docs/images/library.jpg"
  }
 ]
