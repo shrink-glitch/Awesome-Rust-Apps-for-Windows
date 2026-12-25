@@ -8487,5 +8487,18 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 310
+ },
+ {
+  "name": "Calx",
+  "url": "https://github.com/Flick404/calx",
+  "repo": "Flick404/calx",
+  "desc": "A spreadsheet with its own calculation engine (385 functions) that reads and writes .xlsx, as a desktop app and a command-line tool.",
+  "cat": "Office",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "Code written by an AI coding agent."
  }
 ]
