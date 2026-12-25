@@ -8487,5 +8487,41 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 310
+ },
+ {
+  "name": "BuildReap",
+  "url": "https://github.com/byahmadammar/buildreap",
+  "repo": "byahmadammar/buildreap",
+  "desc": "Portable Windows utility that finds stale build folders and local AI model caches, with a GUI, TUI, CLI, and MCP server.",
+  "cat": "Tools & Utilities",
+  "sub": "System Monitors & Disk Tools",
+  "platforms": [
+   "Windows"
+  ],
+  "note": ""
+ },
+ {
+  "name": "ClipAegis",
+  "url": "https://github.com/byahmadammar/clipaegis",
+  "repo": "byahmadammar/clipaegis",
+  "desc": "Offline Windows clipboard vault with DPAPI and AES-256-GCM encryption, a secret-detection firewall, and an MCP server.",
+  "cat": "Tools & Utilities",
+  "sub": "Launchers, Docks & Clipboard",
+  "platforms": [
+   "Windows"
+  ],
+  "note": ""
+ },
+ {
+  "name": "AegisFiles",
+  "url": "https://github.com/byahmadammar/aegisfiles",
+  "repo": "byahmadammar/aegisfiles",
+  "desc": "Portable Windows file manager with Arabic RTL support and a read-only MCP server, based on RustyFiles.",
+  "cat": "Tools & Utilities",
+  "sub": "File, Media & Document Tools",
+  "platforms": [
+   "Windows"
+  ],
+  "note": ""
  }
 ]
