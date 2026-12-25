@@ -8487,5 +8487,18 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 310
+ },
+ {
+  "name": "BudsBar",
+  "url": "https://github.com/megatocha/BudsBar",
+  "repo": "megatocha/BudsBar",
+  "desc": "Taskbar widget with the battery of Bluetooth headphones and the listening time left.",
+  "cat": "Tools & Utilities",
+  "sub": "Input, Remote & Device Control",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "img": "https://raw.githubusercontent.com/megatocha/BudsBar/main/docs/images/en/hero-light.png"
  }
 ]
