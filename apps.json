@@ -8487,5 +8487,18 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 310
+ },
+ {
+  "name": "smart-t9",
+  "url": "https://github.com/Ares123134/smart-t9",
+  "repo": "Ares123134/smart-t9",
+  "desc": "Tray utility that learns per-key mechanical switch chatter thresholds and fixes RU/EN typos with a tiny offline Bayesian model.",
+  "cat": "Tools & Utilities",
+  "sub": "Input, Remote & Device Control",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "img": "https://raw.githubusercontent.com/Ares123134/smart-t9/main/assets/banner.png"
  }
 ]
