@@ -2073,6 +2073,18 @@
   "stars": 100797
  },
  {
+  "name": "RustTake",
+  "url": "https://github.com/ShiroKSH/RustTake",
+  "repo": "ShiroKSH/RustTake",
+  "desc": "Records a screen, window or region with a 30-second replay buffer, local text masking and size-limited GIF or MP4 export.",
+  "cat": "Video & Audio",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "Silent recordings only.",
+  "img": "https://raw.githubusercontent.com/ShiroKSH/RustTake/b1b82b6e768289a4dd9107fb4b4c8f7e5ec2b294/docs/editor.png"
+ },
+ {
   "name": "OpenScreen",
   "url": "https://github.com/getopenscreen/openscreen",
   "repo": "getopenscreen/openscreen",
