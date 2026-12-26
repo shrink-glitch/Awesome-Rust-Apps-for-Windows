@@ -8487,5 +8487,20 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 310
+ },
+ {
+  "name": "sweep",
+  "url": "https://github.com/jrmy-dev/sweep",
+  "repo": "jrmy-dev/sweep",
+  "desc": "Finds stale worktrees, build folders and tool caches left by AI coding agents and checks git state and live sessions before cleaning, with a CLI and tray app.",
+  "cat": "Tools & Utilities",
+  "sub": "System Monitors & Disk Tools",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "img": "https://raw.githubusercontent.com/jrmy-dev/sweep/main/site/shots/candidates-light.webp"
  }
 ]
