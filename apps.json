@@ -1424,6 +1424,20 @@
   "stars": 17
  },
  {
+  "name": "Kaeso",
+  "url": "https://github.com/logicplanes/kaeso",
+  "repo": "logicplanes/kaeso",
+  "desc": "Self-hosted AI gateway with a Windows installer, budgets and request logs.",
+  "cat": "AI & Machine Learning",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "stars": 108
+ },
+ {
   "name": "Kiri",
   "url": "https://github.com/libracoder/kiri",
   "repo": "libracoder/kiri",
