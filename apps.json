@@ -8483,5 +8483,19 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 323
+ },
+ {
+  "name": "Hoardling",
+  "url": "https://github.com/tinywifi/hoardling",
+  "repo": "tinywifi/hoardling",
+  "desc": "A clipboard history manager with search, groups, text recognition in pictures and sync between your own computers.",
+  "cat": "Tools & Utilities",
+  "sub": "Launchers, Docks & Clipboard",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "note": "",
+  "img": "https://raw.githubusercontent.com/tinywifi/hoardling/main/docs/pictures/menu.png"
  }
 ]
