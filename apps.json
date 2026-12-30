@@ -1810,6 +1810,21 @@
   "stars": 623
  },
  {
+  "name": "Scholara",
+  "url": "https://github.com/Zul-Qarnain/scholara",
+  "repo": "Zul-Qarnain/scholara",
+  "desc": "A local-first open-source reference manager (Zotero alternative) with a native GPUI desktop app, CLI, MCP server, and add-by-DOI/ISBN with open-access PDF download.",
+  "cat": "Reading & Research",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "img": "https://raw.githubusercontent.com/Zul-Qarnain/scholara/main/docs/screenshots/scholara-desktop.png",
+  "stars": 2
+ },
+ {
   "name": "青简 Qingjian",
   "url": "https://github.com/qingjian-team/qingjian",
   "repo": "qingjian-team/qingjian",
