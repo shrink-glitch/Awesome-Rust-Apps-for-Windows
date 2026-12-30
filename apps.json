@@ -8483,5 +8483,18 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 323
+ },
+ {
+  "name": "Kiro",
+  "url": "https://github.com/fruyorsan/Kiro",
+  "repo": "fruyorsan/Kiro",
+  "desc": "Replaces the Windows and Linux taskbar with a dynamic-island notch, dock, themes, widgets, AI assistants, QR phone transfer, and fullscreen game boost.",
+  "cat": "Tools & Utilities",
+  "sub": "Launchers, Docks & Clipboard",
+  "platforms": [
+   "Windows",
+   "Linux"
+  ],
+  "note": ""
  }
 ]
