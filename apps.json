@@ -8483,5 +8483,18 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 323
+ },
+ {
+  "name": "Bloatmark",
+  "url": "https://github.com/Kelll31/Bloatmark",
+  "repo": "Kelll31/Bloatmark",
+  "desc": "Compares disk usage, memory, first launch time and uninstall leftovers across app releases.",
+  "cat": "Tools & Utilities",
+  "sub": "System Monitors & Disk Tools",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "Windows x64 alpha",
+  "img": "https://raw.githubusercontent.com/Kelll31/Bloatmark/v0.1.0-alpha.1/docs/images/compare-en.png"
  }
 ]
