@@ -8483,5 +8483,17 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 323
+ },
+ {
+  "name": "Niwcast",
+  "url": "https://github.com/RMoura98/niwcast",
+  "repo": "RMoura98/niwcast",
+  "desc": "Keyboard launcher for Windows with app search, a calculator, clipboard history, emoji and quicklinks.",
+  "cat": "Tools & Utilities",
+  "sub": "Launchers, Docks & Clipboard",
+  "platforms": [
+   "Windows"
+  ],
+  "note": ""
  }
 ]
