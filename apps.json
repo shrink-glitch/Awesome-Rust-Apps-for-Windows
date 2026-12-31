@@ -8483,5 +8483,19 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png",
   "stars": 323
- }
+ },
+{
+  "name": "Separately",
+  "url": "https://github.com/smresponsibilities/separately",
+  "repo": "smresponsibilities/separately",
+  "desc": "Launches the same desktop app with isolated profiles and separate logins via auditable YAML recipes; Windows support is experimental, most recipes untested, Microsoft Teams unsupported.",
+  "cat": "Tools & Utilities",
+  "sub": "Launchers, Docks & Clipboard",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "note": "Windows support experimental"
+}
 ]
