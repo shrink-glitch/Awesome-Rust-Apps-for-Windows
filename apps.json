@@ -1837,6 +1837,20 @@
   "stars": 59
  },
  {
+  "name": "Rustype",
+  "url": "https://github.com/poopsterbate/Rustype",
+  "repo": "poopsterbate/Rustype",
+  "desc": "Offline Pinyin input method for Simplified and Traditional Chinese with on-device learning and typo correction.",
+  "cat": "Input Methods",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "note": "",
+  "img": "https://raw.githubusercontent.com/poopsterbate/Rustype/main/docs/suhang.png"
+ },
+ {
   "name": "Fotollection",
   "url": "https://github.com/hoangphi01/fotollection",
   "repo": "hoangphi01/fotollection",
