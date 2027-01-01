@@ -1588,6 +1588,19 @@
   "stars": 91
  },
  {
+  "name": "Nuttle",
+  "url": "https://github.com/shiyue1250/nuttle",
+  "repo": "shiyue1250/nuttle",
+  "desc": "Keeps the posts, chats, videos and mail you read in a local library that you and your AI agents can search.",
+  "cat": "Notes & Writing",
+  "platforms": [
+   "Windows",
+   "macOS"
+  ],
+  "note": "",
+  "img": "https://raw.githubusercontent.com/shiyue1250/nuttle/main/preview.png"
+ },
+ {
   "name": "Oleafly",
   "url": "https://github.com/Oleafly/Oleafly",
   "repo": "Oleafly/Oleafly",
