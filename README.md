@@ -250,6 +250,7 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 
 - [RustDesk](https://github.com/rustdesk/rustdesk) - An open-source remote desktop application that works as an alternative to TeamViewer and AnyDesk, with self-hosting support. `Windows · macOS · Linux`
 - [OpenLogi](https://github.com/AprilNEA/OpenLogi) - Open-source Logitech mouse configurator for buttons, DPI, and SmartShift. `Windows · macOS · Linux`
+- [rgb4all](https://github.com/Ohannesburger/rgb4all) - Multi-vendor PC RGB lighting, fan curve, battery, and wireless peripheral controller daemon (~6 MB RAM) with Home Assistant sync. `Windows · macOS` _(macOS in beta)_
 - [kanata](https://github.com/jtroo/kanata) - Cross-platform keyboard remapper with layers, tap-hold and macros configured through a text file. `Windows · macOS · Linux`
 - [Rayhunter](https://github.com/EFForg/rayhunter) - Detects cell-site simulators (IMSI catchers) using a supported mobile hotspot; installed from your PC. `Windows · macOS · Linux` _(Requires a supported hotspot)_
 - [Lan Mouse](https://github.com/feschber/lan-mouse) - Shares mouse and keyboard between computers over a LAN. `Windows · macOS · Linux`
